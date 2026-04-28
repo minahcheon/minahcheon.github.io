@@ -1,0 +1,155 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+
+import Hero from '~/components/widgets/Hero.astro';
+import Features from '~/components/widgets/Features.astro';
+import Content from '~/components/widgets/Content.astro';
+import Features3 from '~/components/widgets/Features3.astro';
+import BlogLatestPosts from '~/components/widgets/BlogLatestPosts.astro';
+
+const metadata = {
+  title: '천민아 (Cheon Min-Ah) — NLP · LLM 프롬프트 엔지니어링 연구원',
+  ignoreTitleTemplate: true,
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- Hero ******************* -->
+  <Hero
+    id="hero"
+    actions={[
+      { variant: 'primary', text: '소개', href: '/ko/about' },
+      { text: '이력서 보기', href: '/ko/resume' },
+    ]}
+  >
+    <Fragment slot="title">
+      천민아 <span class="text-accent dark:text-white">Cheon Min-Ah, 공학박사</span>
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      <span class="font-semibold">자연언어처리(NLP) · 생성형 AI · LLM 프롬프트 엔지니어링</span> 연구원 (공학박사). <br />
+      언어학적 이론과 응용 기계학습을 연결해 의미 있는 자연어처리 시스템을 설계합니다.
+    </Fragment>
+  </Hero>
+
+  <!-- Core Competencies ******************* -->
+  <Features
+    id="competencies"
+    tagline="핵심 역량"
+    title="제가 하는 일"
+    subtitle="LLM 프롬프트 엔지니어링부터 말뭉치 구축, 자동채점 시스템까지 — 자연어처리 전 영역의 연구·개발 경험."
+    items={[
+      {
+        title: 'LLM 프롬프트 엔지니어링',
+        description: '대형 언어모델(LLM)을 활용한 업무 체계 효율화 방안 연구. 생성형 AI 기반 프롬프트 설계 및 평가.',
+        icon: 'tabler:prompt',
+      },
+      {
+        title: '개체명 인식 (NER)',
+        description: '딥러닝 기반 다국어 개체명 인식 모델 개발. 자원부족 환경에 적합한 BIT 표기법 연구로 정보과학회논문지 게재.',
+        icon: 'tabler:tags',
+      },
+      {
+        title: '말뭉치 구축',
+        description: '대규모 학습 말뭉치 자동·반자동 생성 기법 연구. 다중 생성단위의 관계 점수 기반 태깅 말뭉치 생성으로 박사학위 취득.',
+        icon: 'tabler:database',
+      },
+      {
+        title: '자동 채점',
+        description: '한국어 서답형 문항 자동채점 시스템 개발. 한국교육과정평가원과 5년 협력, 관련 특허 3건 등재.',
+        icon: 'tabler:checks',
+      },
+      {
+        title: '이중언어사전 자동 구축',
+        description: '비병렬 비교 말뭉치(non-parallel comparable corpora) 기반 이중언어사전 자동 구축. SOM·Perceptron 학습 기반.',
+        icon: 'tabler:language',
+      },
+      {
+        title: 'R&D 동향 분석',
+        description: '한국연구재단 위탁 글로벌 R&D 투자 현황 정보분석. 데이터 기반 유망 연구자 발굴 체계 마련.',
+        icon: 'tabler:chart-arrows',
+      },
+    ]}
+  />
+
+  <!-- About summary ******************* -->
+  <Content
+    id="about"
+    isReversed
+    items={[
+      {
+        title: '학력',
+        description: '한국해양대학교 컴퓨터공학 공학박사 (2021) · 공학석사 (2016) · 공학사 (2014). 지도교수 김재훈.',
+      },
+      {
+        title: '현재 소속',
+        description: '주식회사 메타인텔리전스 컴퓨터과학&인공지능센터 사내이사 (2024.01 ~ 재직중).',
+      },
+      {
+        title: '연구 성과',
+        description: 'KCI 등재 6편 · SCOPUS 1편 · 국제·국내 학술대회 7편 · 등록 특허 3건 · 한국정보과학회 우수논문상 3회 수상.',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80',
+      alt: 'Research workspace',
+    }}
+  >
+    <Fragment slot="content">
+      <h2 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">소개</h2>
+      <p>
+        한국해양대학교에서 자연언어처리 분야로 박사학위를 취득하고, 한국교육과정평가원·ETRI·한국연구재단 등 주요 국가
+        R&D 과제에 18건 참여한 NLP·AI 연구자입니다.
+      </p>
+      <br />
+      <p>
+        현재는 메타인텔리전스에서 LLM 프롬프트 엔지니어링을 활용한 업무 체계 효율화와 글로벌 R&D 동향 분석을 주도하고
+        있습니다.
+      </p>
+    </Fragment>
+
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
+    </Fragment>
+  </Content>
+
+  <!-- Research Philosophy ******************* -->
+  <Features3
+    id="philosophy"
+    tagline="연구 철학"
+    title="Research Philosophy"
+    subtitle="이론과 응용을 연결하는 연구 원칙."
+    columns={2}
+    defaultIcon="tabler:point-filled"
+    items={[
+      {
+        title: '언어학에서 공학으로',
+        description: '언어학적 직관을 견고한 모델·알고리즘으로 옮겨내는 것을 가장 중요한 연구 능력으로 봅니다. 이론적 정합성과 공학적 견고함이 만나는 지점에서 의미 있는 NLP 시스템이 탄생합니다.',
+      },
+      {
+        title: '프롬프트 엔지니어링 · AI 에이전트',
+        description:
+          '현재 집중하는 연구: 프롬프트 엔지니어링과 AI 에이전트를 활용한 보고서 자동 생성·분석. 최신 LLM 역량을 신뢰할 수 있는 연구 도구로 옮겨냅니다.',
+      },
+      {
+        title: '재현성 우선',
+        description: '말뭉치 구축, 평가 지표, 학습 절차의 명세화를 우선합니다. 재현 가능한 연구만이 후속 연구와 산업 응용으로 이어진다고 믿습니다.',
+      },
+      {
+        title: '연구와 산업의 교량',
+        description: '학술 논문에 머무르지 않고 등록 특허나 실제로 쓰이는 분석 도구처럼 손에 잡히는 결과로 이어지는 연구를 추구합니다. 현장 피드백이 다음 연구의 출발점입니다.',
+      },
+    ]}
+  />
+
+  <!-- Latest Insights ******************* -->
+  <BlogLatestPosts
+    id="blog"
+    title="최신 글"
+    information={`자연어처리 · LLM 프롬프트 엔지니어링 · 연구 노트. 최신 글들을 통해 진행 중인 연구와 학습 흔적을 공유합니다.`}
+  >
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
+    </Fragment>
+  </BlogLatestPosts>
+</Layout>

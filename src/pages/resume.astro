@@ -1,0 +1,331 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+
+import Hero from '~/components/widgets/Hero.astro';
+import Steps from '~/components/widgets/Steps.astro';
+import Features3 from '~/components/widgets/Features3.astro';
+import Content from '~/components/widgets/Content.astro';
+
+const metadata = {
+  title: 'Resume — Cheon Min-Ah',
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- Hero ******************* -->
+  <Hero
+    tagline="Resume"
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Contact me',
+        href: 'mailto:minahcheon@metaintelligence.co.kr',
+        icon: 'tabler:mail',
+      },
+    ]}
+  >
+    <Fragment slot="title">Cheon Min-Ah, <span class="text-accent dark:text-white">Ph.D.</span></Fragment>
+
+    <Fragment slot="subtitle">
+      NLP · Generative AI · LLM Prompt Engineering Researcher.<br />
+      Inside Director, MetaIntelligence Inc.
+    </Fragment>
+  </Hero>
+
+  <!-- Experience ******************* -->
+  <Steps
+    id="experience"
+    title="Experience"
+    items={[
+      {
+        title:
+          'Inside Director <br /> <span class="font-normal">MetaIntelligence Inc. · Computer Science & AI Center</span> <br /> <span class="text-sm font-normal">Jan 2024 — Present</span>',
+        description: `Workflow optimization research using LLM prompt engineering. <br /> Global R&D trend analysis and software programming.`,
+        icon: 'tabler:briefcase',
+      },
+      {
+        title:
+          'Postdoctoral Researcher <br /> <span class="font-normal">Regional Innovation AI Convergence Center, Korea Maritime & Ocean University</span> <br /> <span class="text-sm font-normal">Jul 2022 — Dec 2022</span>',
+        description: `1-cycle validation of a fused dataset for indoor positioning.`,
+        icon: 'tabler:briefcase',
+      },
+      {
+        title:
+          'Adjunct Lecturer <br /> <span class="font-normal">Liberal Arts College, Korea Maritime & Ocean University</span> <br /> <span class="text-sm font-normal">Mar 2020 — Feb 2024</span>',
+        description: `Introduction to AI Coding (Python, Machine Learning), Understanding AI, and the C language.`,
+        icon: 'tabler:school',
+      },
+      {
+        title:
+          'Advisory Committee Member <br /> <span class="font-normal">Game Rating and Administration Committee · Objections Advisory Committee</span> <br /> <span class="text-sm font-normal">Apr 2023 — Apr 2025</span>',
+        description: `Expert advisory on objection cases.`,
+        icon: 'tabler:gavel',
+      },
+    ]}
+    classes={{ container: 'max-w-3xl' }}
+  />
+
+  <!-- Education ******************* -->
+  <Steps
+    id="education"
+    title="Education"
+    items={[
+      {
+        title:
+          'Ph.D. in Computer Engineering <br /> <span class="font-normal">Korea Maritime & Ocean University · GPA 4.5 / 4.5</span> <br /> <span class="text-sm font-normal">Mar 2016 — Feb 2021 · Advisor: Prof. Jae-Hoon Kim</span>',
+        description: `<em>Generation of Tagged Corpus Using Relationship Scores of Multiple Generative Units — A Focus on Generation of Named Entity Tagged Corpus</em>`,
+        icon: 'tabler:school',
+      },
+      {
+        title:
+          'M.S. in Computer Engineering <br /> <span class="font-normal">Korea Maritime & Ocean University · GPA 4.38 / 4.5</span> <br /> <span class="text-sm font-normal">Mar 2014 — Feb 2016 · Advisor: Prof. Jae-Hoon Kim</span>',
+        description: `<em>Korean Morphological Analysis and Part-of-Speech Tagger for Applying Korean Automated Scoring of Short-Answer Questions</em>`,
+        icon: 'tabler:school',
+      },
+      {
+        title:
+          'B.S. in IT Engineering <br /> <span class="font-normal">Korea Maritime & Ocean University · Computer Information Engineering · GPA 4.39 / 4.5</span> <br /> <span class="text-sm font-normal">Mar 2010 — Feb 2014</span>',
+        icon: 'tabler:school',
+      },
+    ]}
+    classes={{ container: 'max-w-3xl' }}
+  />
+
+  <!-- Selected R&D Projects ******************* -->
+  <Steps
+    id="projects"
+    title="Selected R&D Projects"
+    isReversed
+    items={[
+      {
+        title:
+          'AI-based Real-time Vision Anomaly Detection System <br /> <span class="font-normal">KISED · Co-researcher</span> <br /> <span class="text-sm font-normal">Aug 2025 — Dec 2025</span>',
+        icon: 'tabler:eye-search',
+      },
+      {
+        title:
+          '2025 Overseas R&D Investment Trend Analysis <br /> <span class="font-normal">National Research Foundation of Korea (NRF) · Co-researcher</span> <br /> <span class="text-sm font-normal">Jun 2025 — Feb 2026</span>',
+        icon: 'tabler:chart-arrows',
+      },
+      {
+        title:
+          'Data-driven Discovery System for Promising Researchers <br /> <span class="font-normal">National Research Foundation of Korea (NRF) · Co-researcher</span> <br /> <span class="text-sm font-normal">Nov 2023 — Apr 2024</span>',
+        icon: 'tabler:user-search',
+      },
+      {
+        title:
+          'Fused Dataset Construction for Indoor Positioning <br /> <span class="font-normal">National Information Society Agency (NIA) · Co-researcher</span> <br /> <span class="text-sm font-normal">Jun 2022 — Dec 2022</span>',
+        icon: 'tabler:map-pin',
+      },
+      {
+        title:
+          'Sonar Image Object Recognition via ML <br /> <span class="font-normal">National Research Foundation of Korea (NRF) · Student Researcher</span> <br /> <span class="text-sm font-normal">Apr 2020 — Feb 2021</span>',
+        icon: 'tabler:brain',
+      },
+      {
+        title:
+          'Multilingual NER for Machine Translation <br /> <span class="font-normal">ETRI Commissioned Projects (3 consecutive) · Student Researcher</span> <br /> <span class="text-sm font-normal">2017 — 2019</span>',
+        icon: 'tabler:tags',
+      },
+      {
+        title:
+          'Korean Short-Answer Automated Scoring <br /> <span class="font-normal">Korea Institute for Curriculum and Evaluation (KICE) · Student Researcher</span> <br /> <span class="text-sm font-normal">Mar 2014 — Nov 2016</span>',
+        description: `Foundation of three registered patents (3 consecutive projects).`,
+        icon: 'tabler:checks',
+      },
+    ]}
+    classes={{ container: 'max-w-3xl' }}
+  />
+
+  <!-- Technical Skills ******************* -->
+  <Features3
+    title="Technical Skills"
+    subtitle="A stack spanning NLP research, LLM applications, and applied AI."
+    columns={3}
+    defaultIcon="tabler:point-filled"
+    items={[
+      { title: 'Languages', description: 'Python, C / C++' },
+      { title: 'ML / DL', description: 'PyTorch, TensorFlow, scikit-learn' },
+      {
+        title: 'NLP',
+        description: 'Morphological analysis, POS tagging, NER, corpus construction, automated scoring',
+      },
+      { title: 'Generative AI', description: 'LLM Prompt Engineering, generative AI applications' },
+      { title: 'Data Analysis', description: 'Python-based analysis & visualization, R&D data analysis' },
+    ]}
+  />
+
+  <!-- Domestic Publications ******************* -->
+  <Content
+    id="publications-domestic"
+    title="Domestic Publications"
+    subtitle="국내 학술지(KCI 등재) 7편 · 국내 학술대회 3편"
+    image={{
+      src: 'https://images.unsplash.com/photo-1455390582262-044cdead277a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80',
+      alt: 'Open notebook and pen — academic writing',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-xl font-bold tracking-tight dark:text-white sm:text-2xl mb-4 mt-2">국내 학술지 (KCI 등재)</h3>
+      <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400">
+        <li>
+          윤호, 김재훈, 김재균, 최민석, 남궁영, 박호민, <strong>천민아(공동)</strong>, 김창현. "자원부족 환경에 적합한
+          BIT 개체명 표기법". <em>정보과학회논문지</em>, 48(3), 293–301, 2021.03.
+        </li>
+        <li>
+          최민석, 김재훈, 김재균, 남궁영, 윤호, <strong>천민아(공동)</strong>, 박호민, 김창현. "XGBoost와 교차검증을
+          이용한 품사부착말뭉치에서의 오류 탐지". <em>정보처리학회논문지: 소프트웨어 및 데이터 공학</em>, 9(7), 221–228,
+          2020.07.
+        </li>
+        <li>
+          김창현, 김재훈, 김재균, 최민석, 윤호, 박호민, <strong>천민아(공동)</strong>, 남궁영. "한국어 말덩이 정의와
+          구묶음: Bi-LSTM/CRFs 모델 활용". <em>정보과학회논문지</em>, 47(6), 587–595, 2020.06.
+        </li>
+        <li>
+          <strong>천민아(공동)</strong>, 김재훈, 박호민, 김창현. "Evaluating and applying deep learning-based
+          multilingual named entity recognition". <em>한국마린엔지니어링학회지</em>, 42(2), 106–113, 2018.02.
+        </li>
+        <li>
+          서형원, 김재훈, <strong>천민아(공동)</strong>, 권홍석. "Bilingual Multiword Expression Alignment by
+          Constituent-Based Similarity Score". <em>JIPS</em>, 12(3), 455–467, 2016.12.
+        </li>
+        <li>
+          <strong>천민아(공동)</strong>, 송미영, 성경희, 노은희, 김재훈, 김창현. "기계학습 분류기의 예측확률과 만장일치를
+          이용한 한국어 서답형 문항 자동채점 시스템". <em>정보처리학회논문지: 소프트웨어 및 데이터 공학</em>, 5(11),
+          527–534, 2016.11.
+        </li>
+        <li>
+          <strong>천민아(공동)</strong>, 임은영, 성경희, 노은희, 김재훈, 서형원. "준지도학습 방법을 이용한 한국어 서답형
+          문항 반자동 채점". <em>인지과학</em>, 26(2), 147–165, 2015.06.
+        </li>
+      </ol>
+
+      <h3 class="text-xl font-bold tracking-tight dark:text-white sm:text-2xl mb-4 mt-8">국내 학술대회</h3>
+      <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400">
+        <li>
+          서형원, 김재훈, <strong>천민아(교신)</strong>. "자기조직화 지도를 이용한 이중언어사전 자동 구축".
+          <em>한국정보처리학회 춘계학술대회</em>, 2015.04.
+        </li>
+        <li>
+          <strong>천민아(제1저자)</strong>, 임은영, 성경희, 노은희, 김재훈, 서형원. "준지도 학습을 이용한 한국어 서답형
+          문항 자동 채점 시스템". <em>제26회 한글 및 한국어 정보처리 학술대회</em>, 2014.10.
+        </li>
+        <li>
+          <strong>천민아(제1저자)</strong>, 성경희, 임은영, 노은희, 김재훈, 서형원. "준지도 학습기반 자동채점시스템에서
+          채점자가 채점 결과에 미치는 영향". <em>2015 한국컴퓨터종합학술대회 논문집</em>, 2014.06.
+        </li>
+      </ol>
+    </Fragment>
+
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
+    </Fragment>
+  </Content>
+
+  <!-- International Publications ******************* -->
+  <Content
+    id="publications-international"
+    isReversed
+    title="International Publications"
+    subtitle="International Journal (SCOPUS) 1 · International Conferences 3"
+    image={{
+      src: 'https://images.unsplash.com/photo-1521295121783-8a321d551ad2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80',
+      alt: 'World map — international research',
+    }}
+  >
+    <Fragment slot="content">
+      <h3 class="text-xl font-bold tracking-tight dark:text-white sm:text-2xl mb-4 mt-2">International Journal (SCOPUS)</h3>
+      <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400">
+        <li>
+          Kim J.-H., <strong>Cheon M.-A.</strong>, Kwon H.-S., Seo H.-W. "Learning Bilingual Lexica from Non-parallel
+          Comparable Corpora using Perceptron Learning". <em>International Journal of Applied Engineering Research</em>,
+          10(18), 39501–39508, Sep 2015.
+        </li>
+      </ol>
+
+      <h3 class="text-xl font-bold tracking-tight dark:text-white sm:text-2xl mb-4 mt-8">International Conferences</h3>
+      <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400">
+        <li>
+          <strong>Cheon M.-A. (1st author)</strong>, Lim E., Sung K., Noh E., Kim J., Seo H. "An Automated Scoring Tool
+          for Korean Supply-Type Items Based on Semi-Supervised Learning". <em>2nd Workshop on NLP Techniques for
+          Educational Applications, ACL-IJCNLP</em>, Jul 2015.
+        </li>
+        <li>
+          Seo H., Kim J., <strong>Cheon M.-A.</strong> "Extracting Bilingual Lexica from Comparable Corpora Using
+          Self-Organizing Maps". <em>8th Workshop on Building and Using Comparable Corpora, ACL-IJCNLP</em>, Jul 2015.
+        </li>
+        <li>
+          Kwon H., Kim J., <strong>Cheon M.-A. (corresponding)</strong>, Seo H. "Unsupervised Perceptron Learning for
+          Bilingual Lexicon Extraction with Synonym Vectors". <em>2015 World Congress on IT Applications and
+          Services</em>, Feb 2015.
+        </li>
+      </ol>
+    </Fragment>
+  </Content>
+
+  <!-- Patents ******************* -->
+  <Content
+    id="patents"
+    isReversed
+    title="Patents"
+    subtitle="Three registered patents (Applicant: KICE / co-inventor)"
+    image={{
+      src: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80',
+      alt: 'Document and pen — registered patents',
+    }}
+  >
+    <Fragment slot="content">
+      <ul class="space-y-4">
+        <li>
+          <p class="font-semibold dark:text-white">10-1713483 · Registered Feb 28, 2017</p>
+          <p class="text-muted dark:text-slate-400">METHOD FOR SCORING SUPPLY TYPE ANSWER SHEET</p>
+        </li>
+        <li>
+          <p class="font-semibold dark:text-white">10-1691327 · Registered Dec 23, 2016</p>
+          <p class="text-muted dark:text-slate-400">
+            METHOD FOR PROCESSING OF NATURAL LANGUAGE FOR SCORING ANSWER SHEET
+          </p>
+        </li>
+        <li>
+          <p class="font-semibold dark:text-white">10-1680007 · Registered Nov 21, 2016</p>
+          <p class="text-muted dark:text-slate-400">METHOD FOR SCORING OF SUPPLY TYPE TEST PAPERS</p>
+        </li>
+      </ul>
+    </Fragment>
+  </Content>
+
+  <!-- Awards ******************* -->
+  <Features3
+    title="Awards & Certifications"
+    subtitle="Recognition and qualifications."
+    columns={3}
+    defaultIcon="tabler:award"
+    classes={{ items: { panel: 'max-w-full sm:max-w-md mx-auto' } }}
+    items={[
+      {
+        title: 'Best Paper Award × 3 — KIISE',
+        description: 'Korean Institute of Information Scientists and Engineers (Oct 2020, 2019, 2014).',
+      },
+      {
+        title: 'Excellence Award (single recipient)',
+        description: 'Korea Maritime & Ocean University (Feb 2014).',
+      },
+      {
+        title: 'Contribution Award — KISTI',
+        description: 'Korea Institute of Science and Technology Information (Sep 2013).',
+      },
+      {
+        title: 'Practical Excellence',
+        description: 'Korea Institute of Industrial Technology (Sep 2013).',
+      },
+      {
+        title: 'Letter of Commendation',
+        description: 'Busan Jungbu Police Station (Jul 2013) — development of crime-prevention smartphone app.',
+      },
+      {
+        title: 'Engineer Information Processing',
+        description: 'HRDK national technical qualification (Nov 2013).',
+      },
+    ]}
+  />
+</Layout>

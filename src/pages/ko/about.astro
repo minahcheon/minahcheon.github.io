@@ -1,0 +1,130 @@
+---
+import Hero from '~/components/widgets/Hero.astro';
+import Stats from '~/components/widgets/Stats.astro';
+import Features3 from '~/components/widgets/Features3.astro';
+import Steps from '~/components/widgets/Steps.astro';
+import Layout from '~/layouts/PageLayout.astro';
+
+const metadata = {
+  title: '소개 — 천민아 (Cheon Min-Ah)',
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- Hero ******************* -->
+  <Hero
+    tagline="소개"
+    image={{
+      src: 'https://images.unsplash.com/photo-1532012197267-da84d127e765?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1675&q=80',
+      alt: 'Books and language',
+    }}
+  >
+    <Fragment slot="title">
+      <span class="block text-3xl md:text-4xl">자연언어처리와 LLM 엔지니어링으로</span>
+      <span class="text-accent dark:text-white">언어 지능을 설계합니다</span>
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      한국해양대학교에서 자연언어처리로 박사학위를 취득한 사내이사.
+      <br />
+      말뭉치 구축, 개체명 인식, 자동채점 시스템에서 LLM 프롬프트 엔지니어링까지 —
+      <br />
+      언어와 기계학습이 만나는 지점에서 10년 이상 연구해 왔습니다.
+    </Fragment>
+  </Hero>
+
+  <!-- Research Journey Stats ******************* -->
+  <Stats
+    title="연구 여정"
+    stats={[
+      { title: 'NLP 경력 (년)', amount: '10+' },
+      { title: 'R&D 과제', amount: '18' },
+      { title: '논문', amount: '14' },
+      { title: '특허·수상', amount: '11' },
+    ]}
+  />
+
+  <!-- Core Focus Areas ******************* -->
+  <Features3
+    title="핵심 분야"
+    subtitle="자연어처리와 인공지능을 가로지르는 세 가지 연구·개발 축."
+    columns={3}
+    isBeforeContent={true}
+    items={[
+      {
+        title: 'NLP · 말뭉치 엔지니어링',
+        description:
+          '한국어 형태소 분석 및 품사 태깅, 다국어 개체명 인식, 다중 생성단위의 관계 점수 기반 태깅 말뭉치 자동 생성. 자원부족 언어를 위한 BIT 표기법 연구.',
+        icon: 'tabler:language-katakana',
+      },
+      {
+        title: '생성형 AI · LLM',
+        description:
+          '메타인텔리전스에서 LLM 프롬프트 엔지니어링을 활용한 업무 체계 효율화 방안 연구 주도. 생성형 AI를 R&D 동향 분석·연구자 발굴에 적용.',
+        icon: 'tabler:robot',
+      },
+      {
+        title: '응용 AI 시스템',
+        description:
+          '한국어 서답형 문항 자동채점 시스템 개발 및 특허 3건 등재. 실내측위 융합데이터셋 검증, 소나 영상 물체인식 등 응용 AI 시스템 다수 참여.',
+        icon: 'tabler:cpu',
+      },
+    ]}
+  />
+
+  <!-- 가치관 -->
+  <Steps
+    title="가치관"
+    subtitle="연구·협업에서 지키려고 하는 원칙들."
+    items={[
+      {
+        title: '재현성 우선',
+        description: '말뭉치 구축, 평가 지표, 학습 절차의 명세화를 우선합니다. 재현 가능한 결과만이 후속 연구와 산업 응용으로 이어집니다.',
+        icon: 'tabler:list-check',
+      },
+      {
+        title: '프롬프트 엔지니어링 · AI 에이전트',
+        description:
+          '프롬프트 엔지니어링과 AI 에이전트를 활용한 보고서 자동 생성·분석 연구. 최신 LLM 역량을 실제 R&D 도구로 옮겨내는 작업.',
+        icon: 'tabler:robot',
+      },
+      {
+        title: '연구와 산업의 교량',
+        description: '학술 논문에 머무르지 않고 등록 특허나 실제로 쓰이는 분석 도구처럼 손에 잡히는 결과로 이어지는 연구를 추구합니다.',
+        icon: 'tabler:rocket',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+      alt: '협업과 연구 작업 환경',
+    }}
+  />
+
+  <!-- 대표 성과 -->
+  <Steps
+    title="대표 성과"
+    subtitle="대표 성과 및 인정 이력."
+    isReversed={true}
+    items={[
+      {
+        title: '한국정보과학회 우수논문상 3회 수상',
+        description: '2014, 2019, 2020년 — 자연언어처리 분야 연구 성과로 우수논문상을 수상했습니다.',
+        icon: 'tabler:award',
+      },
+      {
+        title: '서답형 답안 자동채점 특허 3건 등록',
+        description: '2016~2017년, 한국교육과정평가원과의 5년 협력 결과로 자동채점 관련 특허 3건이 등록되었습니다.',
+        icon: 'tabler:certificate',
+      },
+      {
+        title: '주요 국가 R&D 과제 18건 참여',
+        description: '한국연구재단, ETRI, 한국교육과정평가원, NIA, 창업진흥원 등 주요 발주기관 R&D 과제에 18건 참여.',
+        icon: 'tabler:building-bank',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1611462985358-60d3498e0364?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+      alt: '성과와 이정표',
+    }}
+  />
+</Layout>

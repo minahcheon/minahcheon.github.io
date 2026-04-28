@@ -4,7 +4,7 @@ import Header from '~/components/widgets/Header.astro';
 import Footer from '~/components/widgets/Footer.astro';
 import Announcement from '~/components/widgets/Announcement.astro';
 
-import { headerData, footerData } from '~/navigation';
+import { headerData, headerDataKo, footerData, footerDataKo } from '~/navigation';
 
 import type { MetaData } from '~/types';
 
@@ -13,6 +13,23 @@ export interface Props {
 }
 
 const { metadata } = Astro.props;
+
+const pathname = new URL(Astro.url).pathname.replace(/\/$/, '') || '/';
+const isKo = pathname === '/ko' || pathname.startsWith('/ko/');
+
+let altPath: string;
+if (isKo) {
+  altPath = pathname.replace(/^\/ko/, '') || '/';
+} else {
+  altPath = pathname === '/' ? '/ko' : `/ko${pathname}`;
+}
+
+const baseHeader = isKo ? headerDataKo : headerData;
+const activeHeader = {
+  ...baseHeader,
+  actions: [{ text: isKo ? 'English' : '한국어', href: altPath }],
+};
+const activeFooter = isKo ? footerDataKo : footerData;
 ---
 
 <Layout metadata={metadata}>
@@ -20,12 +37,12 @@ const { metadata } = Astro.props;
     <Announcement />
   </slot>
   <slot name="header">
-    <Header {...headerData} isSticky showRssFeed showToggleTheme />
+    <Header {...activeHeader} isSticky showToggleTheme />
   </slot>
   <main>
     <slot />
   </main>
   <slot name="footer">
-    <Footer {...footerData} />
+    <Footer {...activeFooter} />
   </slot>
 </Layout>
