@@ -45,7 +45,7 @@ export const footerData = {
     },
   ],
   footNote: `
-    Made by <a class="text-blue-600 underline dark:text-muted" href="https://github.com/minahcheon">Cheon Min-Ah</a> · All rights reserved.
+    Made by <a class="text-blue-600 underline dark:text-muted" href="https://github.com/minahcheon">Min-Ah Cheon</a> · All rights reserved.
   `,
 };
 

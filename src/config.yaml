@@ -1,5 +1,5 @@
 site:
-  name: Cheon Min-Ah
+  name: Min-Ah Cheon
   site: 'https://minahcheon.github.io'
   base: '/'
   trailingSlash: false
@@ -14,7 +14,7 @@ metadata:
     index: true
     follow: true
   openGraph:
-    site_name: Cheon Min-Ah
+    site_name: Min-Ah Cheon
     images:
       - url: '~/assets/images/default.png'
         width: 1200
