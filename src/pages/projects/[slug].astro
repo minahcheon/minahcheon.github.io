@@ -11,7 +11,7 @@ const { project: p } = Astro.props as { project: Project };
 
 const images = {
   patents: { src: '~/assets/images/site/patents-ko.svg', alt: '분류기 3개가 같은 답일 때만 자동 채점하는 예시' },
-  hero: { src: '~/assets/images/site/hero-ko.svg', alt: '자동채점에서 개체명 인식, 말뭉치 생성으로 이어진 연구 흐름' },
+  ner: { src: '~/assets/images/site/ner-ko.svg', alt: '문자 단위 개체명 인식과 다중 작업 생성 모델로 학습 말뭉치를 만드는 흐름' },
 };
 const image = p.image && images[p.image];
 ---
@@ -34,7 +34,7 @@ const image = p.image && images[p.image];
       }
     </dl>
 
-    {image && <Image class="mt-8 w-full h-auto rounded-md" width={1600} height={900} src={image.src} alt={image.alt} />}
+    {image && <Image class="mt-8 w-full h-auto rounded-md" width={1600} height={p.image === 'ner' ? 600 : 900} src={image.src} alt={image.alt} />}
 
     {
       [...p.sections, { title: '성과', items: p.results }].map((section) => (

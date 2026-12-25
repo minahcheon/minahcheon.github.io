@@ -10,7 +10,7 @@ export interface Project {
   sections: { title: string; items: string[] }[];
   results: string[];
   links?: { text: string; href: string }[];
-  image?: 'patents' | 'hero';
+  image?: 'patents' | 'ner';
 }
 
 // 보안유지서약 대상 과제: 카드만 두고 상세 페이지를 만들지 않는다. 내용을 더 적지 말 것.
@@ -143,12 +143,12 @@ export const projects: Project[] = [
         title: '2019 ~ 2020. 학습 말뭉치가 부족한 문제 (박사 학위논문)',
         items: [
           'GPT-2를 다중 작업으로 고쳐 부분 단어·품사·개체명을 함께 생성',
-          '문장 40,000개, 새 개체명 6,130개 생성. 개체명 인식기 3종 평균 F1 74.02 → 75.57',
+          '문장 40,000개, 새 개체명 6,130개 생성. 개체명 인식기 3종 평균 F1 74.02% → 75.57%',
         ],
       },
     ],
     results: ['개체명 인식 주제 제1저자 논문 5편 (학술지 1편, 학술대회 4편)', '공학박사 학위 (2021)'],
     links: [{ text: '논문', href: '/resume#publications' }],
-    image: 'hero',
+    image: 'ner',
   },
 ];
