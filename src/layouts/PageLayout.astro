@@ -20,6 +20,8 @@ const isEn = pathname === '/en' || pathname.startsWith('/en/');
 let altPath: string;
 if (isEn) {
   altPath = pathname.replace(/^\/en/, '') || '/';
+} else if (pathname.startsWith('/projects/')) {
+  altPath = '/en/resume';
 } else {
   altPath = pathname === '/' ? '/en' : `/en${pathname}`;
 }

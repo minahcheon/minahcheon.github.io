@@ -26,8 +26,8 @@ const metadata = {
 
     <Fragment slot="subtitle">
       <span class="font-semibold">AI Agent · RAG · Output Verification · NLP</span> Researcher. <br />
-      I built AI agent workflows that evaluate technologies and generate reports, and my research has centered on
-      checking automated results against human judgment.
+      I built AI agent workflows that generate analysis reports, and my research has centered on checking
+      automated results against human judgment.
     </Fragment>
   </Hero>
 
@@ -41,13 +41,13 @@ const metadata = {
       {
         title: 'AI Agents & RAG',
         description:
-          'Developed a LangChain multi-agent system that collects evidence, evaluates technologies on seven indicators, and generates reports. Each technology has its own ChromaDB collection, so retrieval stays within that technology’s documents.',
+          'Composed an AI agent workflow with LangChain that runs from evidence collection and retrieval to report generation.',
         icon: 'tabler:robot',
       },
       {
         title: 'Verifying Generated Output',
         description:
-          'Rather than accept the AI agent’s scores and citations as given, I put rules in code that cap scores by evidence count and source tier, and a post-processing step that removes citations not in the evidence list. I also checked generated text against its evidence, revised prompts, and reran.',
+          'I check generated output against its evidence instead of accepting it as given. tech-scout has a step that checks cited sentences against their evidence.',
         icon: 'tabler:list-check',
       },
       {
@@ -71,7 +71,7 @@ const metadata = {
       {
         title: 'Personal Project: tech-scout (in progress)',
         description:
-          'A LangGraph agent I am building to measure the per-call cost and quality my company system did not record (built with AI coding tools). It has hybrid search (BM25, bge-m3, RRF), per-call logging of tokens, cost, and latency, and a step that checks cited sentences against their evidence; code is merged after review by an AI review tool and tests. The evaluation set has its format and tooling in place; labels are not written yet.',
+          'A LangGraph agent I am building to experiment with per-call cost and quality logging (built with AI coding tools). It has hybrid search (BM25, bge-m3, RRF), per-call logging of tokens, cost, and latency, and a step that checks cited sentences against their evidence; code is merged after review by an AI review tool and tests. The evaluation set has its format and tooling in place; labels are not written yet.',
         icon: 'tabler:telescope',
       },
     ]}
@@ -97,10 +97,6 @@ const metadata = {
           '51 journal and conference papers (13 as first author) · 3 registered patents · KIISE Best Paper Award.',
       },
     ]}
-    image={{
-      src: '~/assets/images/site/home-en.svg',
-      alt: 'Evidence from papers, patents and the web scored by indicator into a cited report, with scoring rules',
-    }}
   >
     <Fragment slot="content">
       <h2 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">About me</h2>
@@ -111,16 +107,13 @@ const metadata = {
       </p>
       <br />
       <p>
-        At MetaIntelligence, in a two-person team, I built an AI agent workflow that evaluates emerging overseas R&D
-        technologies and generates analysis reports for the National Research Foundation of Korea. I first built and
-        mainly developed the per-technology evaluation and report generation system, and we delivered two technology
-        reports covering 100 emerging technologies. In 2026 I wrote the LLM and SLM plan for the follow-on project
-        proposal, and that contract was signed in December 2026.
+        At MetaIntelligence, I worked on AI agent workflow-based analysis report generation in National Research
+        Foundation of Korea projects. Details are withheld under a confidentiality agreement.
       </p>
       <br />
       <p>
-        I am now building tech-scout, a personal project, to measure the per-call cost and quality my company system did
-        not record (built with AI coding tools).
+        I am now building tech-scout, a personal project for experimenting with per-call cost and quality logging (built
+        with AI coding tools).
       </p>
     </Fragment>
 

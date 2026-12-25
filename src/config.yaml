@@ -9,7 +9,7 @@ metadata:
   title:
     default: 천민아
     template: '%s — 천민아'
-  description: 'AI Agent · RAG · 생성 결과 검증 · 자연어처리 연구원 (공학박사). 기술을 평가하고 보고서를 만드는 AI Agent workflow를 구성했고, 서답형 자동채점과 개체명 인식을 연구했습니다.'
+  description: 'AI Agent · RAG · 생성 결과 검증 · 자연어처리 연구원 (공학박사). 분석 보고서를 생성하는 AI Agent workflow를 구성했고, 서답형 자동채점과 개체명 인식을 연구했습니다.'
   robots:
     index: true
     follow: true

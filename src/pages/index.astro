@@ -26,7 +26,8 @@ const metadata = {
 
     <Fragment slot="subtitle">
       <span class="font-semibold">AI Agent · RAG · 생성 결과 검증 · 자연어처리</span> 연구원. <br />
-      기술을 평가하고 보고서를 만드는 AI Agent workflow를 구성했고, 자동채점 결과를 사람 채점과 비교해 검증하는 연구도 해 왔습니다.
+      분석 보고서를 생성하는 AI Agent workflow를 구성했고, 자동채점 결과를 사람 채점과 비교해 검증하는 연구도 해
+      왔습니다.
     </Fragment>
   </Hero>
 
@@ -39,14 +40,13 @@ const metadata = {
     items={[
       {
         title: 'AI Agent · RAG',
-        description:
-          '근거 수집부터 지표 7개 평가, 보고서 생성까지 이어지는 시스템을 LangChain 멀티 에이전트로 개발했습니다. 기술마다 ChromaDB 컬렉션을 따로 두어 검색 범위를 그 기술의 문서로 한정했습니다.',
+        description: '근거 수집과 검색, 보고서 생성으로 이어지는 AI Agent workflow를 LangChain으로 구성했습니다.',
         icon: 'tabler:robot',
       },
       {
         title: '생성 결과 검증',
         description:
-          'AI Agent가 준 점수와 인용은 그대로 쓰지 않았습니다. 근거 수와 출처 등급에 따라 점수에 상한을 두고, 근거 목록에 없는 출처는 지우는 규칙을 코드로 넣었습니다. 생성한 문안은 근거와 직접 대조하면서 프롬프트를 고쳐 다시 실행했습니다.',
+          '생성 결과를 그대로 쓰지 않고 근거와 대조해 확인합니다. tech-scout에는 인용 문장을 근거와 대조하는 단계를 넣었습니다.',
         icon: 'tabler:list-check',
       },
       {
@@ -70,7 +70,7 @@ const metadata = {
       {
         title: '개인 프로젝트 tech-scout (진행 중)',
         description:
-          '회사 시스템에서는 남기지 못한 호출별 비용과 품질을 측정해 보려고 만들고 있는 LangGraph 에이전트입니다(AI 코딩 도구 사용). 하이브리드 검색(BM25, bge-m3, RRF), 호출별 토큰·비용·지연 기록, 인용 문장 검증을 넣었고, 코드는 AI 리뷰 도구의 리뷰와 테스트를 거쳐 병합합니다. 평가셋은 틀과 도구까지 만들었고, 라벨은 아직 작성하지 않았습니다.',
+          '호출별 비용과 품질을 기록하며 실험하려고 만들고 있는 LangGraph 에이전트입니다(AI 코딩 도구 사용). 하이브리드 검색(BM25, bge-m3, RRF), 호출별 토큰·비용·지연 기록, 인용 문장 검증을 넣었고, 코드는 AI 리뷰 도구의 리뷰와 테스트를 거쳐 병합합니다. 평가셋은 틀과 도구까지 만들었고, 라벨은 아직 작성하지 않았습니다.',
         icon: 'tabler:telescope',
       },
     ]}
@@ -94,10 +94,6 @@ const metadata = {
         description: '학술지·학술대회 논문 51편(제1저자 13편) · 등록 특허 3건 · 한국정보과학회 우수논문상 수상.',
       },
     ]}
-    image={{
-      src: '~/assets/images/site/home-ko.svg',
-      alt: '논문·특허·웹 근거를 모아 지표별로 평가하고 출처가 붙은 보고서를 만드는 흐름과 점수 규칙',
-    }}
   >
     <Fragment slot="content">
       <h2 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">소개</h2>
@@ -107,15 +103,12 @@ const metadata = {
       </p>
       <br />
       <p>
-        메타인텔리전스에서는 한국연구재단 과제로 해외 R&D 유망기술을 평가하고 분석 보고서를 만드는 AI Agent workflow를 2인
-        팀에서 구성했습니다. 저는 기술별 평가·보고서 생성 시스템을 처음 만들고 주로 개발했고, 유망기술 100개의 기술
-        보고서 2종을 납품했습니다. 2026년에는 후속 사업 제안서의 LLM·SLM 분야 계획을 썼고, 이 사업은 2026년 12월에
-        계약이 체결되었습니다.
+        메타인텔리전스에서는 한국연구재단 과제에서 AI Agent workflow 기반 분석 보고서 생성 업무를 했습니다. 상세 내용은
+        보안유지서약에 따라 비공개입니다.
       </p>
       <br />
       <p>
-        지금은 회사 시스템에서는 남기지 못한 호출별 비용과 품질을 측정해 보려고 개인 프로젝트 tech-scout를 만들고
-        있습니다(AI 코딩 도구 사용).
+        지금은 호출별 비용과 품질을 기록하며 실험하는 개인 프로젝트 tech-scout를 만들고 있습니다(AI 코딩 도구 사용).
       </p>
     </Fragment>
 
