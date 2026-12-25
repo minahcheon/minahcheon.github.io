@@ -28,7 +28,7 @@ const metadata = {
     <Fragment slot="title">Min-Ah Cheon, <span class="text-accent dark:text-white">Ph.D.</span></Fragment>
 
     <Fragment slot="subtitle">
-      LLM Agent · RAG · LLM Evaluation · NLP Researcher.<br />
+      LLM Agent · RAG · Output Verification · NLP Researcher.<br />
       Ph.D. in Computer Engineering.
     </Fragment>
   </Hero>
@@ -41,7 +41,7 @@ const metadata = {
       {
         title:
           'Researcher <br /> <span class="font-normal">MetaIntelligence Inc. · Corporate R&D Center</span> <br /> <span class="text-sm font-normal">Jan 2024 — Dec 2026</span>',
-        description: `Developed an LLM-based system that evaluates emerging overseas R&D technologies and generates analysis reports for the National Research Foundation of Korea (LangChain, OpenAI API, ChromaDB, PostgreSQL). <br /> In a two-person team, responsible for per-technology evaluation, evidence review, and report generation. Delivered two technology reports covering 100 emerging technologies. <br /> Led a team study on automating analysis work, and wrote the LLM and SLM plan for the follow-on project proposal (contract signed Dec 2026).`,
+        description: `Developed an LLM-based system that evaluates emerging overseas R&D technologies and generates analysis reports for the National Research Foundation of Korea (LangChain, OpenAI API, Anthropic API, ChromaDB, PostgreSQL). <br /> First built and mainly developed the per-technology evaluation and report generation system (two-person team). Put rules in code that cap the LLM’s scores by evidence count and source tier, and post-process its citations. Delivered two technology reports covering 100 emerging technologies. <br /> Led a team study on automating analysis work, and wrote the LLM and SLM plan for the follow-on project proposal (contract signed Dec 2026).`,
         icon: 'tabler:briefcase',
       },
       {
@@ -100,8 +100,8 @@ const metadata = {
     items={[
       {
         title:
-          'tech-scout (personal project) <br /> <span class="font-normal">Solo developer</span> <br /> <span class="text-sm font-normal">Aug 2026 — Dec 2026</span>',
-        description: `14 LangGraph nodes, hybrid search (BM25, bge-m3, RRF), an execution harness (retries, response cache, cost cap, per-call logging of tokens, cost, and latency, provider switching), and evaluation-set tooling. Built with FastAPI, MCP, Docker, and GitHub Actions. 10 runs completed on a local model (qwen3 14B); evaluation-set labeling in progress.`,
+          'tech-scout (personal project) <br /> <span class="font-normal">Solo developer · built with AI coding tools</span> <br /> <span class="text-sm font-normal">Aug 2026 — Dec 2026</span>',
+        description: `14 LangGraph nodes, hybrid search (BM25, bge-m3, RRF), an execution harness (retries, response cache, cost cap, per-call logging of tokens, cost, and latency, provider switching), citation checks, and evaluation-set tooling. Built with FastAPI, MCP, Docker, and GitHub Actions. Code is merged after review by an AI review tool and tests. 10 runs completed on a local model (qwen3 14B); evaluation-set labels not written yet.`,
         icon: 'tabler:telescope',
       },
       {
@@ -162,19 +162,16 @@ const metadata = {
   <!-- Technical Skills ******************* -->
   <Features3
     title="Technical Skills"
-    subtitle="LLM applications, retrieval, NLP models, and evaluation."
+    subtitle="LLM applications, retrieval, NLP models, evaluation, and dev environment."
     columns={3}
     defaultIcon="tabler:point-filled"
     items={[
-      { title: 'LLM · Agent', description: 'LangChain, OpenAI API, prompt design' },
-      { title: 'Retrieval · Data', description: 'ChromaDB, text-embedding search, PostgreSQL' },
-      {
-        title: 'NLP Models',
-        description:
-          'NER (LSTM-CRF, Multi-Head Attention), short-answer automated scoring (semi-supervised classifiers), SciBERT, KeyBERT',
-      },
-      { title: 'Evaluation', description: 'F1, exact agreement, accuracy, validation against human scoring' },
-      { title: 'Languages · Frameworks', description: 'Python, PyTorch, C/C++' },
+      { title: 'LLM · Agent', description: 'LangChain, LangGraph (personal project), OpenAI API, Anthropic API, prompt design' },
+      { title: 'Retrieval · Data', description: 'ChromaDB, text-embedding search, BM25 + RRF hybrid search (personal project), PostgreSQL' },
+      { title: 'NLP Models', description: 'NER (LSTM-CRF, Multi-Head Attention), short-answer automated scoring (semi-supervised classifiers)' },
+      { title: 'Evaluation · Verification', description: 'F1, exact agreement, accuracy, validation against human scoring, citation checks on generated text' },
+      { title: 'Languages · Frameworks', description: 'Python, PyTorch, FastAPI (personal project), C/C++' },
+      { title: 'Dev Environment', description: 'Git, GitHub Actions, Docker, pytest (personal project)' },
     ]}
   />
 

@@ -27,7 +27,7 @@ const metadata = {
     <Fragment slot="title">천민아 <span class="text-accent dark:text-white">Cheon Min-Ah, 공학박사</span></Fragment>
 
     <Fragment slot="subtitle">
-      LLM Agent · RAG · LLM 평가 · 자연어처리 연구원.<br />
+      LLM Agent · RAG · 생성 결과 검증 · 자연어처리 연구원.<br />
       공학박사 (컴퓨터공학).
     </Fragment>
   </Hero>
@@ -40,7 +40,7 @@ const metadata = {
       {
         title:
           '연구원 <br /> <span class="font-normal">주식회사 메타인텔리전스 · 기업부설연구소</span> <br /> <span class="text-sm font-normal">2024.01 — 2026.12</span>',
-        description: `한국연구재단 해외 R&D 유망기술을 평가하고 분석 보고서를 만드는 LLM 기반 시스템 개발 (LangChain, OpenAI API, ChromaDB, PostgreSQL). <br /> 2인 팀에서 기술별 세부 평가, 근거 검토, 보고서 생성 담당. 유망기술 100개의 기술 보고서 2종 납품. <br /> 분석 업무 자동화 방안 연구 주도(팀 공동 수행), 후속 사업 제안서의 LLM·SLM 분야 계획 작성 (2026.12 계약 체결).`,
+        description: `한국연구재단 해외 R&D 유망기술을 평가하고 분석 보고서를 만드는 LLM 기반 시스템 개발 (LangChain, OpenAI API, Anthropic API, ChromaDB, PostgreSQL). <br /> 기술별 평가·보고서 생성 시스템을 처음 만들고 주로 개발 (2인 팀). LLM이 준 점수와 인용을 그대로 쓰지 않도록 근거 수와 출처 등급으로 점수에 상한을 거는 규칙과 인용 후처리를 코드로 넣음. 유망기술 100개의 기술 보고서 2종 납품. <br /> 분석 업무 자동화 방안 연구 주도(팀 공동 수행), 후속 사업 제안서의 LLM·SLM 분야 계획 작성 (2026.12 계약 체결).`,
         icon: 'tabler:briefcase',
       },
       {
@@ -99,8 +99,8 @@ const metadata = {
     items={[
       {
         title:
-          'tech-scout (개인 프로젝트) <br /> <span class="font-normal">1인 개발</span> <br /> <span class="text-sm font-normal">2026.08 — 2026.12</span>',
-        description: `LangGraph 14개 노드, 하이브리드 검색(BM25, bge-m3, RRF), 실행 하네스(재시도, 응답 캐시, 비용 상한, 호출별 토큰·비용·지연 기록, 공급자 전환), 평가셋 도구. FastAPI, MCP, Docker, GitHub Actions 사용. 로컬 모델(qwen3 14B)로 10건 실행, 평가셋 라벨 작성 중.`,
+          'tech-scout (개인 프로젝트) <br /> <span class="font-normal">1인 개발 · AI 코딩 도구 사용</span> <br /> <span class="text-sm font-normal">2026.08 — 2026.12</span>',
+        description: `LangGraph 14개 노드, 하이브리드 검색(BM25, bge-m3, RRF), 실행 하네스(재시도, 응답 캐시, 비용 상한, 호출별 토큰·비용·지연 기록, 공급자 전환), 인용 문장 검증, 평가셋 도구. FastAPI, MCP, Docker, GitHub Actions 사용. 코드는 AI 리뷰 도구의 리뷰와 테스트를 거쳐 병합. 로컬 모델(qwen3 14B)로 10건 실행. 평가셋 라벨은 작성 전.`,
         icon: 'tabler:telescope',
       },
       {
@@ -161,19 +161,16 @@ const metadata = {
   <!-- 보유 기술 -->
   <Features3
     title="보유 기술"
-    subtitle="LLM 응용, 검색, 자연어처리 모델, 평가."
+    subtitle="LLM 응용, 검색, 자연어처리 모델, 평가, 개발 환경."
     columns={3}
     defaultIcon="tabler:point-filled"
     items={[
-      { title: 'LLM · Agent', description: 'LangChain, OpenAI API, 프롬프트 설계' },
-      { title: '검색 · 데이터', description: 'ChromaDB, 텍스트 임베딩 검색, PostgreSQL' },
-      {
-        title: 'NLP 모델',
-        description:
-          '개체명 인식(LSTM-CRF, Multi-Head Attention), 서답형 자동채점(준지도학습 분류기), SciBERT, KeyBERT',
-      },
-      { title: '평가', description: 'F1, 완전일치도, 정확률, 사람 채점과의 비교 검증' },
-      { title: '언어 · 프레임워크', description: 'Python, PyTorch, C/C++' },
+      { title: 'LLM · Agent', description: 'LangChain, LangGraph(개인 프로젝트), OpenAI API, Anthropic API, 프롬프트 설계' },
+      { title: '검색 · 데이터', description: 'ChromaDB, 텍스트 임베딩 검색, BM25·RRF 결합 검색(개인 프로젝트), PostgreSQL' },
+      { title: 'NLP 모델', description: '개체명 인식(LSTM-CRF, Multi-Head Attention), 서답형 자동채점(준지도학습 분류기)' },
+      { title: '평가 · 검증', description: 'F1, 완전일치도, 정확률, 사람 채점과의 비교 검증, 생성 문장의 인용 검증' },
+      { title: '언어 · 프레임워크', description: 'Python, PyTorch, FastAPI(개인 프로젝트), C/C++' },
+      { title: '개발 환경', description: 'Git, GitHub Actions, Docker, pytest (개인 프로젝트)' },
     ]}
   />
 

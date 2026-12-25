@@ -6,7 +6,7 @@ import Features from '~/components/widgets/Features.astro';
 import Content from '~/components/widgets/Content.astro';
 
 const metadata = {
-  title: 'Min-Ah Cheon — LLM Agent · RAG · LLM Evaluation · NLP',
+  title: 'Min-Ah Cheon — LLM Agent · RAG · Output Verification · NLP',
   ignoreTitleTemplate: true,
 };
 ---
@@ -25,7 +25,7 @@ const metadata = {
     </Fragment>
 
     <Fragment slot="subtitle">
-      <span class="font-semibold">LLM Agent · RAG · LLM Evaluation · NLP</span> Researcher. <br />
+      <span class="font-semibold">LLM Agent · RAG · Output Verification · NLP</span> Researcher. <br />
       I developed an LLM-based system that evaluates technologies and generates reports, and my research has centered on
       checking automated results against human judgment.
     </Fragment>
@@ -45,9 +45,9 @@ const metadata = {
         icon: 'tabler:robot',
       },
       {
-        title: 'Reviewing Generated Output',
+        title: 'Verifying Generated Output',
         description:
-          'Checked generated text directly against its evidence passages, then revised prompts and analysis conditions and reran when they did not match. Sources used in evaluation are linked to each report’s reference list.',
+          'Rather than accept the LLM’s scores and citations as given, I put rules in code that cap scores by evidence count and source tier, and a post-processing step that removes citations not in the evidence list. I also checked generated text against its evidence, revised prompts, and reran.',
         icon: 'tabler:list-check',
       },
       {
@@ -71,7 +71,7 @@ const metadata = {
       {
         title: 'Personal Project: tech-scout',
         description:
-          'Building an agent on my own with 14 LangGraph nodes, hybrid search (BM25, bge-m3, RRF), and per-call logging of tokens, cost, and latency. It has completed 10 runs on a local model, and evaluation-set labeling is in progress.',
+          'A LangGraph agent I am building to measure the per-call cost and quality my company system did not record (built with AI coding tools). It has hybrid search (BM25, bge-m3, RRF), per-call logging of tokens, cost, and latency, and a step that checks cited sentences against their evidence; code is merged after review by an AI review tool and tests. The evaluation set has its format and tooling in place; labels are not written yet.',
         icon: 'tabler:telescope',
       },
     ]}
@@ -112,14 +112,14 @@ const metadata = {
       <br />
       <p>
         At MetaIntelligence, in a two-person team, I developed an LLM-based system that evaluates emerging overseas R&D
-        technologies and generates analysis reports for the National Research Foundation of Korea. I was responsible for
-        per-technology evaluation, evidence review, and report generation, and we delivered two technology reports
+        technologies and generates analysis reports for the National Research Foundation of Korea. I first built and
+        mainly developed the per-technology evaluation and report generation system, and we delivered two technology reports
         covering 100 emerging technologies. In 2026 I wrote the LLM and SLM plan for the follow-on project proposal, and
         that contract was signed in December 2026.
       </p>
       <br />
       <p>
-        I am now building tech-scout, a personal project: an agent with per-call logging and evaluation-set tooling.
+        I am now building tech-scout, a personal project, to measure the per-call cost and quality my company system did not record (built with AI coding tools).
       </p>
     </Fragment>
 

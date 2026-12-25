@@ -6,7 +6,7 @@ import Features from '~/components/widgets/Features.astro';
 import Content from '~/components/widgets/Content.astro';
 
 const metadata = {
-  title: '천민아 — LLM Agent · RAG · LLM 평가 · 자연어처리 연구원',
+  title: '천민아 — LLM Agent · RAG · 생성 결과 검증 · 자연어처리 연구원',
   ignoreTitleTemplate: true,
 };
 ---
@@ -25,7 +25,7 @@ const metadata = {
     </Fragment>
 
     <Fragment slot="subtitle">
-      <span class="font-semibold">LLM Agent · RAG · LLM 평가 · 자연어처리</span> 연구원. <br />
+      <span class="font-semibold">LLM Agent · RAG · 생성 결과 검증 · 자연어처리</span> 연구원. <br />
       LLM으로 기술을 평가하고 보고서를 만드는 시스템을 개발했고, 자동 결과를 사람의 판정과 비교해 검증하는 연구를 해 왔습니다.
     </Fragment>
   </Hero>
@@ -44,9 +44,9 @@ const metadata = {
         icon: 'tabler:robot',
       },
       {
-        title: '생성 결과 검수',
+        title: '생성 결과 검증',
         description:
-          '생성된 문안을 근거 문단과 직접 대조하고, 맞지 않으면 프롬프트와 분석 조건을 고쳐 다시 실행했습니다. 평가에 쓴 자료는 보고서의 출처 목록에 연결했습니다.',
+          'LLM이 준 점수와 인용을 그대로 쓰지 않도록, 근거 수와 출처 등급으로 점수에 상한을 거는 규칙과 근거 목록에 없는 출처를 지우는 인용 후처리를 코드로 넣었습니다. 생성된 문안은 근거와 직접 대조해 프롬프트를 고치고 다시 실행했습니다.',
         icon: 'tabler:list-check',
       },
       {
@@ -70,7 +70,7 @@ const metadata = {
       {
         title: '개인 프로젝트 tech-scout',
         description:
-          'LangGraph 14개 노드, 하이브리드 검색(BM25, bge-m3, RRF), 호출별 토큰·비용·지연 기록을 갖춘 에이전트를 혼자 만들고 있습니다. 로컬 모델로 10건을 실행했고 평가셋 라벨을 작성하고 있습니다.',
+          '회사 시스템에서 기록하지 못한 호출별 비용과 품질을 재 보려고 만들고 있는 LangGraph 에이전트입니다(AI 코딩 도구 사용). 하이브리드 검색(BM25, bge-m3, RRF), 호출별 토큰·비용·지연 기록, 인용 문장 검증을 넣었고, 코드는 AI 리뷰 도구의 리뷰와 테스트를 거쳐 병합합니다. 평가셋은 틀과 도구까지 만들었고 라벨은 작성 전입니다.',
         icon: 'tabler:telescope',
       },
     ]}
@@ -108,12 +108,12 @@ const metadata = {
       <br />
       <p>
         메타인텔리전스에서는 한국연구재단 과제로 해외 R&D 유망기술을 평가하고 분석 보고서를 만드는 LLM 기반 시스템을 2인
-        팀에서 개발했습니다. 저는 기술별 평가와 근거 검토, 보고서 생성을 맡았고, 유망기술 100개의 기술 보고서 2종을
+        팀에서 개발했습니다. 저는 기술별 평가·보고서 생성 시스템을 처음 만들고 주로 개발했고, 유망기술 100개의 기술 보고서 2종을
         납품했습니다. 2026년에는 후속 사업 제안서의 LLM·SLM 분야 계획을 썼고, 이 사업은 2026년 12월에 계약이
         체결되었습니다.
       </p>
       <br />
-      <p>지금은 개인 프로젝트 tech-scout에서 호출별 기록과 평가셋 도구를 갖춘 에이전트를 만들고 있습니다.</p>
+      <p>지금은 회사 시스템에서 기록하지 못한 호출별 비용과 품질을 재 보려고 개인 프로젝트 tech-scout를 만들고 있습니다(AI 코딩 도구 사용).</p>
     </Fragment>
 
     <Fragment slot="bg">
