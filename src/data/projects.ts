@@ -118,10 +118,6 @@ export const projects: Project[] = [
       '등록 특허 3건 (공동발명자): 10-1713483, 10-1691327, 10-1680007',
       '연구팀 시스템이 국가수준 학업성취도 평가에 시범 적용',
     ],
-    links: [
-      { text: '특허', href: '/resume#patents' },
-      { text: '논문', href: '/resume#publications' },
-    ],
     image: 'patents',
   },
   {
