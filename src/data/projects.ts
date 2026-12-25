@@ -11,12 +11,14 @@ export interface Project {
   results: string[];
   links?: { text: string; href: string }[];
   image?: 'patents' | 'ner' | 'report' | 'scout';
+  confidential?: boolean;
 }
 
 export const projects: Project[] = [
   // 보안유지서약 대상 과제: 개요와 일반적인 흐름만. 내용을 더 적지 말 것.
   {
     slug: 'agent-report-generation',
+    confidential: true,
     title: 'AI Agent workflow 기반 보고서 생성',
     org: '한국연구재단 · 주식회사 메타인텔리전스',
     period: '2024.07 — 2024.12 / 2025.06 — 2026.02',
@@ -26,10 +28,7 @@ export const projects: Project[] = [
     sections: [
       {
         title: '개요',
-        items: [
-          '자료를 모으고, AI Agent가 분석하고, 결과를 확인해 보고서로 정리하는 흐름',
-          '상세 내용은 보안유지서약에 따라 비공개',
-        ],
+        items: ['자료를 모으고, AI Agent가 분석하고, 결과를 확인해 보고서로 정리하는 흐름'],
       },
     ],
     results: [],
