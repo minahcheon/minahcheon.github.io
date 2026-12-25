@@ -10,6 +10,10 @@ export function getStaticPaths() {
 const { project: p } = Astro.props as { project: Project };
 
 const images = {
+  scout: {
+    src: '~/assets/images/site/scout-ko.svg',
+    alt: '범위 분류부터 마무리까지의 tech-scout 실행 흐름과 실행 하네스',
+  },
   report: {
     src: '~/assets/images/site/report-ko.svg',
     alt: '자료 수집, AI Agent, 결과 확인을 거쳐 분석 보고서를 만드는 흐름',
@@ -46,7 +50,7 @@ const image = p.image && images[p.image];
         <Image
           class="mt-8 w-full h-auto rounded-md"
           width={1600}
-          height={{ report: 300, ner: 600, patents: 900 }[p.image!]}
+          height={{ report: 300, scout: 440, ner: 600, patents: 900 }[p.image!]}
           src={image.src}
           alt={image.alt}
         />

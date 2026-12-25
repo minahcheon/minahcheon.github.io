@@ -10,7 +10,7 @@ export interface Project {
   sections: { title: string; items: string[] }[];
   results: string[];
   links?: { text: string; href: string }[];
-  image?: 'patents' | 'ner' | 'report';
+  image?: 'patents' | 'ner' | 'report' | 'scout';
 }
 
 export const projects: Project[] = [
@@ -37,6 +37,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'tech-scout',
+    image: 'scout',
     title: 'tech-scout (개인 프로젝트, 진행 중)',
     org: '1인 개발 · AI 코딩 도구 사용',
     period: '2026.08 — 현재',
@@ -48,9 +49,8 @@ export const projects: Project[] = [
     ],
     sections: [
       {
-        title: '흐름 (LangGraph 노드 14개)',
+        title: '구성',
         items: [
-          '범위 분류 → 수집 → 분석 → 평가 → 합의 → 보고서 → 검증 → 마무리',
           '실행 하네스: 재시도, 응답 캐시, 비용 상한, 호출별 토큰·비용·지연 기록, 공급자 전환',
           '근거 검색: 기본 BM25, 설정으로 임베딩 검색(bge-m3)을 켜 RRF로 결합',
         ],
