@@ -58,8 +58,8 @@ const image = p.image && images[p.image];
       image && (
         <Image
           class="mt-8 w-full h-auto rounded-md"
-          width={p.image === 'report' ? 1000 : 1600}
-          height={{ report: 730, scout: 440, ner: 600, patents: 900 }[p.image!]}
+          width={p.image === 'report' || p.image === 'scout' ? 1000 : 1600}
+          height={{ report: 730, scout: 1280, ner: 600, patents: 900 }[p.image!]}
           src={image.src}
           alt={image.alt}
         />
