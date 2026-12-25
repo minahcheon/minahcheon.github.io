@@ -6,130 +6,105 @@ import Steps from '~/components/widgets/Steps.astro';
 import Layout from '~/layouts/PageLayout.astro';
 
 const metadata = {
-  title: 'About — Min-Ah Cheon',
+  title: '소개',
 };
 ---
 
 <Layout metadata={metadata}>
   <!-- Hero ******************* -->
   <Hero
-    tagline="About"
+    tagline="소개"
     image={{
       src: 'https://images.unsplash.com/photo-1532012197267-da84d127e765?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1675&q=80',
-      alt: 'Books and language',
+      alt: '책과 언어',
     }}
   >
     <Fragment slot="title">
-      <span class="block text-3xl md:text-4xl">Architecting Language Intelligence with</span>
-      <span class="text-accent dark:text-white">NLP & LLM Engineering</span>
+      <span class="block text-3xl md:text-4xl">자연어처리 연구에서</span>
+      <span class="text-accent dark:text-white">LLM 시스템 개발까지</span>
     </Fragment>
 
     <Fragment slot="subtitle">
-      Researcher with a Ph.D. in NLP from Korea Maritime & Ocean University.
+      한국해양대학교에서 자연어처리로 박사 학위를 받은 연구원입니다.
       <br />
-      Over a decade at the intersection of language and machine learning —
+      서답형 자동채점, 개체명 인식, 말뭉치 구축을 연구했고,
       <br />
-      from corpus construction, named entity recognition, and automated scoring to LLM agents and RAG.
+      지금은 LLM Agent와 RAG 시스템을 만들고 그 결과를 검증하는 일을 합니다.
     </Fragment>
   </Hero>
 
-  <!-- Research Journey Stats ******************* -->
+  <!-- 숫자 ******************* -->
   <Stats
-    title="Research Journey"
+    title="연구 이력"
     stats={[
-      { title: 'Years in NLP', amount: '10+' },
-      { title: 'R&D Projects', amount: '18' },
-      { title: 'Publications', amount: '14' },
-      { title: 'Patents & Awards', amount: '10' },
+      { title: 'NLP 경력 (년)', amount: '10+' },
+      { title: 'R&D 과제', amount: '18' },
+      { title: '논문', amount: '14' },
+      { title: '특허·수상', amount: '10' },
     ]}
   />
 
-  <!-- Core Focus Areas ******************* -->
+  <!-- 핵심 분야 ******************* -->
   <Features3
-    title="Core Focus Areas"
-    subtitle="Three research and engineering pillars across NLP and AI."
+    title="핵심 분야"
+    subtitle="지금 하는 일과 그 바탕이 된 연구."
     columns={3}
     isBeforeContent={true}
     items={[
       {
-        title: 'NLP & Corpus Engineering',
+        title: 'LLM Agent · RAG · LLM 평가',
         description:
-          'Korean morphological analysis and POS tagging, multilingual NER, and automatic generation of tagged corpora using relationship scores of multiple generative units. Includes the BIT NER scheme for low-resource languages.',
+          '메타인텔리전스에서 유망기술을 평가하고 근거를 붙인 분석 보고서를 만드는 시스템을 개발했습니다. 생성 결과는 근거와 대조해 검수했습니다. 개인 프로젝트 tech-scout에서는 호출별 기록과 평가셋 도구를 만들고 있습니다.',
+        icon: 'tabler:robot',
+      },
+      {
+        title: '자연어처리 · 말뭉치',
+        description:
+          '한국어 형태소 분석과 품사 태깅, 다국어 개체명 인식, 개체명 인식 학습 말뭉치 자동 생성을 연구했습니다. 자원이 적은 환경에 맞는 BIT 표기법 연구에 공동저자로 참여했습니다.',
         icon: 'tabler:language-katakana',
       },
       {
-        title: 'Generative AI & LLM',
+        title: '자동채점',
         description:
-          'Developed an LLM agent and RAG system at MetaIntelligence that evaluates emerging technologies and generates evidence-linked analysis reports.',
-        icon: 'tabler:robot',
-      },
-      {
-        title: 'Applied AI Systems',
-        description:
-          'Worked on the Korean short-answer automated scoring system (3 registered patents). Contributed to indoor-positioning dataset validation and sonar image object recognition, among other applied AI systems.',
-        icon: 'tabler:cpu',
+          '한국어 서답형 문항 자동채점 연구에 한국교육과정평가원 연차 과제 3건(2014~2016)으로 참여했습니다. 자동채점 결과를 사람 채점과 비교해 검증했고, 관련 특허 3건에 공동발명자로 올랐습니다.',
+        icon: 'tabler:checks',
       },
     ]}
   />
 
-  <!-- Values ******************* -->
+  <!-- 대표 성과 ******************* -->
   <Steps
-    title="Values"
-    subtitle="Principles I keep in research and collaboration."
-    items={[
-      {
-        title: 'Reproducibility First',
-        description:
-          'I prioritize specifying corpora, evaluation metrics, and training procedures. Only reproducible results turn into follow-up research and industrial application.',
-        icon: 'tabler:list-check',
-      },
-      {
-        title: 'Prompt Engineering & AI Agents',
-        description:
-          'Researching automated report generation and analysis with prompt engineering and AI agent workflows — turning frontier LLM capabilities into production research tools.',
-        icon: 'tabler:robot',
-      },
-      {
-        title: 'Bridging Research & Industry',
-        description:
-          'I pursue research that ships as something tangible — registered patents, deployed analysis tools, validated systems — not papers that gather dust.',
-        icon: 'tabler:rocket',
-      },
-    ]}
-    image={{
-      src: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
-      alt: 'Collaboration and research workspace',
-    }}
-  />
-
-  <!-- Highlights ******************* -->
-  <Steps
-    title="Highlights"
-    subtitle="Key accomplishments and recognition."
+    title="대표 성과"
+    subtitle="납품, 수상, 특허, 과제."
     isReversed={true}
     items={[
       {
-        title: 'KIISE Best Paper Award × 2',
+        title: '유망기술 100개 기술 보고서 2종 납품',
         description:
-          'Best Paper Award from the Korean Institute of Information Scientists and Engineers in 2014 and 2020 for NLP research.',
+          '한국연구재단 과제(2025.06 ~ 2026.02)에서 유망기술 100개를 지표 7개, 관점 6개로 평가하고 기술 보고서 2종을 납품했습니다. 후속 사업은 2026년 12월에 계약이 체결되었습니다.',
+        icon: 'tabler:file-check',
+      },
+      {
+        title: '한국정보과학회 우수논문상 2회 수상',
+        description: '2014년과 2020년에 자연어처리 분야 연구로 우수논문상을 받았습니다.',
         icon: 'tabler:award',
       },
       {
-        title: 'Three Registered Patents in Automated Scoring',
+        title: '서답형 답안 자동채점 특허 3건 등록',
         description:
-          'Three patents on automated scoring of short-answer items (2016–2017), as co-inventor, from three annual projects with KICE (2014–2016).',
+          '한국교육과정평가원 연차 과제 3건(2014~2016)의 결과로 2016~2017년에 자동채점 관련 특허 3건이 등록되었습니다(공동발명자).',
         icon: 'tabler:certificate',
       },
       {
-        title: '18 National R&D Projects',
+        title: '국가 R&D 과제 18건 참여',
         description:
-          'Participated in 18 national R&D projects under organizations including NRF, ETRI, KICE, NIA, and KISED.',
+          '한국연구재단, ETRI, 한국교육과정평가원, NIA, 창업진흥원 등이 발주한 R&D 과제 18건에 참여했습니다.',
         icon: 'tabler:building-bank',
       },
     ]}
     image={{
       src: 'https://images.unsplash.com/photo-1611462985358-60d3498e0364?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
-      alt: 'Recognition and milestones',
+      alt: '성과와 이정표',
     }}
   />
 </Layout>

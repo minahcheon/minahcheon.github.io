@@ -23,10 +23,13 @@ export interface Props {
 
 const { metadata = {} } = Astro.props;
 const { language, textDirection } = I18N;
+
+const pagePath = new URL(Astro.url).pathname;
+const pageLanguage = pagePath === '/en' || pagePath.startsWith('/en/') ? 'en' : language;
 ---
 
 <!doctype html>
-<html lang={language} dir={textDirection} class="2xl:text-[20px]">
+<html lang={pageLanguage} dir={textDirection} class="2xl:text-[20px]">
   <head>
     <CommonMeta />
     <Favicons />

@@ -27,6 +27,13 @@ export default defineConfig({
   output: 'static',
   trailingSlash: 'never',
 
+  // Old Korean URLs (/ko/...) now live at the site root.
+  redirects: {
+    '/ko': '/',
+    '/ko/about': '/about',
+    '/ko/resume': '/resume',
+  },
+
   integrations: [
     tailwind({
       applyBaseStyles: false,

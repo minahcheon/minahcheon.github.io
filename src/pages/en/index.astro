@@ -1,0 +1,129 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+
+import Hero from '~/components/widgets/Hero.astro';
+import Features from '~/components/widgets/Features.astro';
+import Content from '~/components/widgets/Content.astro';
+
+const metadata = {
+  title: 'Min-Ah Cheon — LLM Agent · RAG · LLM Evaluation · NLP',
+  ignoreTitleTemplate: true,
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- Hero ******************* -->
+  <Hero
+    id="hero"
+    actions={[
+      { variant: 'primary', text: 'About me', href: '/en/about' },
+      { text: 'View Resume', href: '/en/resume' },
+    ]}
+  >
+    <Fragment slot="title">
+      Min-Ah Cheon <span class="text-accent dark:text-white">Ph.D.</span>
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      <span class="font-semibold">LLM Agent · RAG · LLM Evaluation · NLP</span> Researcher. <br />
+      I developed an LLM-based system that evaluates technologies and generates reports, and my research has centered on
+      checking automated results against human judgment.
+    </Fragment>
+  </Hero>
+
+  <!-- What I do ******************* -->
+  <Features
+    id="work"
+    tagline="What I do"
+    title="Research and Engineering"
+    subtitle="From LLM agents and RAG systems to automated scoring, named entity recognition, and corpus construction."
+    items={[
+      {
+        title: 'LLM Agents & RAG',
+        description:
+          'Developed a LangChain multi-agent system that collects evidence, evaluates technologies on seven indicators, and generates reports. Each technology has its own ChromaDB collection, so retrieval stays within that technology’s documents.',
+        icon: 'tabler:robot',
+      },
+      {
+        title: 'Reviewing Generated Output',
+        description:
+          'Checked generated text directly against its evidence passages, then revised prompts and analysis conditions and reran when they did not match. Sources used in evaluation are linked to each report’s reference list.',
+        icon: 'tabler:list-check',
+      },
+      {
+        title: 'Automated Scoring & Evaluation',
+        description:
+          'Validated automated scoring of Korean short-answer items against human scoring, using exact agreement and accuracy. The research team’s system was piloted in the National Assessment of Educational Achievement.',
+        icon: 'tabler:checks',
+      },
+      {
+        title: 'Named Entity Recognition',
+        description:
+          'Researched Korean and multilingual NER with LSTM-CRF and Multi-Head Attention. My 2018 first-author paper reports F1 of 84.84% for Korean and 89.56% for Japanese.',
+        icon: 'tabler:tags',
+      },
+      {
+        title: 'Corpus Construction',
+        description:
+          'Earned my Ph.D. with a method for automatically generating NER training corpora. Co-authored work on error detection in POS-tagged corpora and the BIT named-entity tagging scheme.',
+        icon: 'tabler:database',
+      },
+      {
+        title: 'Personal Project: tech-scout',
+        description:
+          'Building an agent on my own with 14 LangGraph nodes, hybrid search (BM25, bge-m3, RRF), and per-call logging of tokens, cost, and latency. It has completed 10 runs on a local model, and evaluation-set labeling is in progress.',
+        icon: 'tabler:telescope',
+      },
+    ]}
+  />
+
+  <!-- About summary ******************* -->
+  <Content
+    id="about"
+    isReversed
+    items={[
+      {
+        title: 'Education',
+        description:
+          'Ph.D. in Computer Engineering, Korea Maritime & Ocean University (2021). M.S. (2016), B.S. (2014). Advisor: Prof. Jae-Hoon Kim.',
+      },
+      {
+        title: 'Recent Affiliation',
+        description: 'Researcher, Corporate R&D Center, MetaIntelligence Inc. (Jan 2024 — Dec 2026).',
+      },
+      {
+        title: 'Research Output',
+        description: '14 journal and conference papers · 3 registered patents · 2× KIISE Best Paper Awards.',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80',
+      alt: 'Research workspace',
+    }}
+  >
+    <Fragment slot="content">
+      <h2 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">About me</h2>
+      <p>
+        I earned a Ph.D. in natural language processing from Korea Maritime & Ocean University. In graduate school I
+        researched automated scoring of short-answer items in projects for KICE, and named entity recognition in
+        projects commissioned by ETRI.
+      </p>
+      <br />
+      <p>
+        At MetaIntelligence, in a two-person team, I developed an LLM-based system that evaluates emerging overseas R&D
+        technologies and generates analysis reports for the National Research Foundation of Korea. I was responsible for
+        per-technology evaluation, evidence review, and report generation, and we delivered two technology reports
+        covering 100 emerging technologies. In 2026 I wrote the LLM and SLM plan for the follow-on project proposal, and
+        that contract was signed in December 2026.
+      </p>
+      <br />
+      <p>
+        I am now building tech-scout, a personal project: an agent with per-call logging and evaluation-set tooling.
+      </p>
+    </Fragment>
+
+    <Fragment slot="bg">
+      <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
+    </Fragment>
+  </Content>
+</Layout>

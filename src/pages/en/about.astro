@@ -1,0 +1,112 @@
+---
+import Hero from '~/components/widgets/Hero.astro';
+import Stats from '~/components/widgets/Stats.astro';
+import Features3 from '~/components/widgets/Features3.astro';
+import Steps from '~/components/widgets/Steps.astro';
+import Layout from '~/layouts/PageLayout.astro';
+
+const metadata = {
+  title: 'About — Min-Ah Cheon',
+  ignoreTitleTemplate: true,
+};
+---
+
+<Layout metadata={metadata}>
+  <!-- Hero ******************* -->
+  <Hero
+    tagline="About"
+    image={{
+      src: 'https://images.unsplash.com/photo-1532012197267-da84d127e765?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1675&q=80',
+      alt: 'Books and language',
+    }}
+  >
+    <Fragment slot="title">
+      <span class="block text-3xl md:text-4xl">From NLP Research to</span>
+      <span class="text-accent dark:text-white">Building LLM Systems</span>
+    </Fragment>
+
+    <Fragment slot="subtitle">
+      Researcher with a Ph.D. in NLP from Korea Maritime & Ocean University.
+      <br />
+      I researched automated scoring, named entity recognition, and corpus construction,
+      <br />
+      and now build LLM agent and RAG systems and check what they produce.
+    </Fragment>
+  </Hero>
+
+  <!-- Stats ******************* -->
+  <Stats
+    title="Research Record"
+    stats={[
+      { title: 'Years in NLP', amount: '10+' },
+      { title: 'R&D Projects', amount: '18' },
+      { title: 'Publications', amount: '14' },
+      { title: 'Patents & Awards', amount: '10' },
+    ]}
+  />
+
+  <!-- Core Focus Areas ******************* -->
+  <Features3
+    title="Core Focus Areas"
+    subtitle="What I do now, and the research behind it."
+    columns={3}
+    isBeforeContent={true}
+    items={[
+      {
+        title: 'LLM Agents, RAG & LLM Evaluation',
+        description:
+          'At MetaIntelligence I developed a system that evaluates emerging technologies and generates evidence-linked analysis reports, and reviewed its output against the evidence. In my personal project tech-scout I am building per-call logging and evaluation-set tooling.',
+        icon: 'tabler:robot',
+      },
+      {
+        title: 'NLP & Corpora',
+        description:
+          'Korean morphological analysis and POS tagging, multilingual NER, and automatic generation of NER training corpora. Co-authored the BIT tagging scheme for low-resource settings.',
+        icon: 'tabler:language-katakana',
+      },
+      {
+        title: 'Automated Scoring',
+        description:
+          'Took part in Korean short-answer automated scoring research across three annual KICE projects (2014–2016). Validated automated scores against human scoring, and am a co-inventor on three related patents.',
+        icon: 'tabler:checks',
+      },
+    ]}
+  />
+
+  <!-- Highlights ******************* -->
+  <Steps
+    title="Highlights"
+    subtitle="Delivery, awards, patents, and projects."
+    isReversed={true}
+    items={[
+      {
+        title: 'Two Technology Reports Covering 100 Emerging Technologies',
+        description:
+          'In a National Research Foundation of Korea project (Jun 2025 — Feb 2026), evaluated 100 emerging technologies on seven indicators from six perspectives and delivered two technology reports. The follow-on contract was signed in December 2026.',
+        icon: 'tabler:file-check',
+      },
+      {
+        title: 'KIISE Best Paper Award × 2',
+        description:
+          'Best Paper Award from the Korean Institute of Information Scientists and Engineers in 2014 and 2020 for NLP research.',
+        icon: 'tabler:award',
+      },
+      {
+        title: 'Three Registered Patents in Automated Scoring',
+        description:
+          'Three patents on automated scoring of short-answer items, registered in 2016–2017, as co-inventor, from three annual projects with KICE (2014–2016).',
+        icon: 'tabler:certificate',
+      },
+      {
+        title: '18 National R&D Projects',
+        description:
+          'Participated in 18 national R&D projects under organizations including NRF, ETRI, KICE, NIA, and KISED.',
+        icon: 'tabler:building-bank',
+      },
+    ]}
+    image={{
+      src: 'https://images.unsplash.com/photo-1611462985358-60d3498e0364?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80',
+      alt: 'Recognition and milestones',
+    }}
+  />
+</Layout>

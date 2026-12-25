@@ -3,7 +3,7 @@ import Layout from '~/layouts/Layout.astro';
 import Header from '~/components/widgets/Header.astro';
 import Footer from '~/components/widgets/Footer.astro';
 
-import { headerData, headerDataKo, footerData, footerDataKo } from '~/navigation';
+import { headerData, headerDataEn, footerData, footerDataEn } from '~/navigation';
 
 import type { MetaData } from '~/types';
 
@@ -14,21 +14,22 @@ export interface Props {
 const { metadata } = Astro.props;
 
 const pathname = new URL(Astro.url).pathname.replace(/\/$/, '') || '/';
-const isKo = pathname === '/ko' || pathname.startsWith('/ko/');
+// Korean is the default language at the site root; English pages live under /en.
+const isEn = pathname === '/en' || pathname.startsWith('/en/');
 
 let altPath: string;
-if (isKo) {
-  altPath = pathname.replace(/^\/ko/, '') || '/';
+if (isEn) {
+  altPath = pathname.replace(/^\/en/, '') || '/';
 } else {
-  altPath = pathname === '/' ? '/ko' : `/ko${pathname}`;
+  altPath = pathname === '/' ? '/en' : `/en${pathname}`;
 }
 
-const baseHeader = isKo ? headerDataKo : headerData;
+const baseHeader = isEn ? headerDataEn : headerData;
 const activeHeader = {
   ...baseHeader,
-  actions: [{ text: isKo ? 'English' : '한국어', href: altPath }],
+  actions: [{ text: isEn ? '한국어' : 'English', href: altPath }],
 };
-const activeFooter = isKo ? footerDataKo : footerData;
+const activeFooter = isEn ? footerDataEn : footerData;
 ---
 
 <Layout metadata={metadata}>
