@@ -46,17 +46,16 @@ export const projects: Project[] = [
     org: '1인 개발 · AI 코딩 도구 사용',
     period: '2026.08 — 현재',
     icon: 'tabler:telescope',
-    summary: '기술 이름을 넣으면 근거를 모아 평가하고 인용이 붙은 보고서를 쓰는 LangGraph 파이프라인.',
+    summary: '기술 이름을 넣으면 근거를 모아 평가하고 인용이 붙은 보고서를 쓰는 파이프라인.',
     facts: [
       ['시작한 이유', '호출별 비용과 품질을 기록하며 실험하기 위해'],
-      ['사용 기술', 'Python, LangGraph, FastAPI, MCP, Docker, GitHub Actions'],
     ],
     sections: [
       {
         title: '구성',
         items: [
           '실행 하네스: 재시도, 응답 캐시, 비용 상한, 호출별 토큰·비용·지연 기록, 공급자 전환',
-          '근거 검색: 기본 BM25, 설정으로 임베딩 검색(bge-m3)을 켜 RRF로 결합',
+          '근거 검색: 키워드 검색에 임베딩 검색을 함께 쓰도록 설정 가능',
         ],
       },
       {

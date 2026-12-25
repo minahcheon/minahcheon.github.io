@@ -42,7 +42,7 @@ const metadata = {
       {
         title:
           '연구원 <br /> <span class="font-normal">주식회사 메타인텔리전스 · 기업부설연구소</span> <br /> <span class="text-sm font-normal">2024.01 — 2026.12</span>',
-        description: `한국연구재단 과제에서 AI Agent workflow 기반 분석 보고서 생성 (LangChain, OpenAI API, Anthropic API). <br /> 상세 내용은 보안유지서약에 따라 비공개입니다.`,
+        description: `한국연구재단 과제에서 AI Agent workflow 기반 분석 보고서 생성. <br /> 상세 내용은 보안유지서약에 따라 비공개입니다.`,
         icon: 'tabler:briefcase',
       },
       {
@@ -128,28 +128,17 @@ const metadata = {
     </ul>
   </section>
 
-  <!-- 보유 기술 -->
+  <!-- 연구 분야 -->
   <Features3
-    title="보유 기술"
-    subtitle="LLM 응용, 검색, 자연어처리 모델, 평가, 개발 환경."
-    columns={3}
+    title="연구 분야"
+    subtitle="연구하고 작업해 온 분야."
+    columns={2}
     defaultIcon="tabler:point-filled"
     items={[
-      {
-        title: 'AI Agent',
-        description: 'LangChain, LangGraph(개인 프로젝트), OpenAI API, Anthropic API, 프롬프트 설계',
-      },
-      {
-        title: '검색 · 데이터',
-        description: 'ChromaDB, 텍스트 임베딩 검색, BM25·RRF 결합 검색(개인 프로젝트), PostgreSQL',
-      },
-      {
-        title: 'NLP 모델',
-        description: '개체명 인식(LSTM-CRF, Multi-Head Attention), 서답형 자동채점(준지도학습 분류기)',
-      },
-      { title: '평가 · 검증', description: 'F1, 완전일치도, 정확률, 사람 채점과의 비교 검증, 생성 문장의 인용 검증' },
-      { title: '언어 · 프레임워크', description: 'Python, PyTorch, FastAPI(개인 프로젝트), C/C++' },
-      { title: '개발 환경', description: 'Git, GitHub Actions, Docker, pytest (개인 프로젝트)' },
+      { title: 'AI Agent workflow', description: '여러 단계를 연결해 분석 보고서를 생성하는 흐름 구성' },
+      { title: '생성 결과 검증', description: '생성한 내용을 근거와 대조해 확인' },
+      { title: '자연어처리', description: '형태소 분석, 개체명 인식, 학습 말뭉치 생성' },
+      { title: '자동채점 · 평가', description: '서답형 문항 자동채점, 사람 채점과의 비교 검증' },
     ]}
   />
 
