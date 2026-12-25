@@ -177,126 +177,278 @@ const metadata = {
     ]}
   />
 
-  <!-- 국내 학술 논문 -->
-  <Content
-    id="publications-domestic"
-    title="국내 학술 논문"
-    subtitle="국내 학술지(KCI 등재) 7편 · 국내 학술대회 6편"
-    image={{
-      src: 'https://images.unsplash.com/photo-1455390582262-044cdead277a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80',
-      alt: '학술 논문 작성 노트와 펜',
-    }}
-  >
-    <Fragment slot="content">
-      <h3 class="text-xl font-bold tracking-tight dark:text-white sm:text-2xl mb-4 mt-2">국내 학술지 (KCI 등재)</h3>
+  <!-- 논문 -->
+  <section class="relative not-prose scroll-mt-[72px]" id="publications">
+    <div class="absolute inset-0 pointer-events-none -z-[1]" aria-hidden="true">
+      <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
+    </div>
+    <div class="relative mx-auto max-w-4xl px-4 md:px-6 py-12 md:py-16 lg:py-20 text-default">
+      <div class="mb-8 md:mx-auto md:mb-12 text-center max-w-3xl">
+        <h2 class="font-bold leading-tighter tracking-tighter font-heading text-heading text-3xl md:text-4xl">논문</h2>
+        <p class="mt-4 text-muted text-xl">전체 51편 · 제1저자 13편 · 공저 38편</p>
+      </div>
+
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white mb-2">제1저자 논문</h3>
+      <h4 class="text-lg font-bold dark:text-white mt-6 mb-3">학술지 (4편)</h4>
       <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400">
         <li>
-          윤호, 김재훈, 김재균, 최민석, 남궁영, 박호민, <strong>천민아(공동)</strong>, 김창현. "자원부족 환경에 적합한
-          BIT 개체명 표기법". <em>정보과학회논문지</em>, 48(3), 293–301, 2021.03.
+          <strong>천민아</strong>, 김창현, 박호민, 김재훈. "Evaluating and Applying Deep Learning-Based Multilingual
+          Named Entity Recognition". <em>한국마린엔지니어링학회지</em>, 42(2), 106–113, 2018.02.
         </li>
         <li>
-          최민석, 김재훈, 김재균, 남궁영, 윤호, <strong>천민아(공동)</strong>, 박호민, 김창현. "XGBoost와 교차검증을
-          이용한 품사부착말뭉치에서의 오류 탐지". <em>정보처리학회논문지: 소프트웨어 및 데이터 공학</em>, 9(7), 221–228,
+          <strong>천민아</strong>, 김창현, 김재훈, 노은희, 성경희, 송미영. "기계학습 분류기의 예측확률과 만장일치를
+          이용한 한국어 서답형 문항 자동채점 시스템". <em>정보처리학회논문지: 소프트웨어 및 데이터 공학</em>, 5(11),
+          527–534, 2016.11.
+        </li>
+        <li>
+          <strong>천민아</strong>, 서형원, 김재훈, 노은희, 성경희, 임은영. "준지도학습 방법을 이용한 한국어 서답형 문항
+          반자동 채점". <em>인지과학</em>, 26(2), 147–165, 2015.06.
+        </li>
+        <li>
+          <strong>천민아</strong>, 하현주, 김양호, 황훈규, 김재훈. "가로 세로 낱말 맞추기 게임 어플리케이션을 위한
+          보드판 자동 생성 방법". <em>Journal of the Research Institute of Industrial Technology</em>, 30(1), 78–83,
+          2013.
+        </li>
+      </ol>
+      <h4 class="text-lg font-bold dark:text-white mt-6 mb-3">학술대회 (9편)</h4>
+      <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400">
+        <li>
+          <strong>Min-Ah Cheon</strong>, Chang-Hyun Kim, Jae-Kyun Kim, Ho-Min Park, Ho Yoon, Min-Seok Choi, Young
+          Namgoong, Jae-Hoon Kim. "Performance Evaluation of Character-Aware Multilingual Named Entity Recognition with
+          Multi-Head Attention". <em>Proceedings of the International Symposium on Marine Engineering and Technology</em
+          >, 2019.10.
+        </li>
+        <li>
+          <strong>천민아</strong>, 김창현, 박호민, 김재훈. "Multi-Head Attention 방법을 적용한 문자 기반의 다국어 개체명
+          인식". <em>제30회 한글 및 한국어 정보처리 학술대회</em>, 167–171, 2018.10.
+        </li>
+        <li>
+          <strong>Min-Ah Cheon</strong>, Chang-Hyun Kim, Ho-Min Park, Kyung-Mok Noh, Jae-Hoon Kim. "Character-Aware
+          Named Entity Recognition Using Bi_LSTM/CRF". <em
+            >Proceedings of the International Symposium on Marine Engineering and Technology</em
+          >, 126–128, 2017.10.
+        </li>
+        <li>
+          <strong>천민아</strong>, 김창현, 박호민, 노경목, 김재훈. "제한된 언어 자원 환경에서의 다국어 개체명 인식". <em
+            >제29회 한글 및 한국어 정보처리 학술대회</em
+          >, 143–146, 2017.10.
+        </li>
+        <li>
+          <strong>Min-Ah Cheon</strong>, Jae-Hoon Kim, Eunhee Noh, Mi-Young Song, Jong-Im Park, Yuhyang Kim, Do-Gil Lee.
+          "Classify and Examine: Using Semi-supervised Learning with Ensemble Learning to Score Short-Answer Questions
+          in Korean". <em
+            >Proceedings of the First Workshop on Women and Underrepresented Minorities in Natural Language Processing
+            (WiNLP)</em
+          >, 2017.07.
+        </li>
+        <li>
+          <strong>천민아</strong>, 김창현, 김재훈, 노은희, 성경희, 송미영, 박종임, 김유향. "한국어 서답형 문항 자동채점
+          시스템의 성능 개선". <em>제28회 한글 및 한국어 정보처리 학술대회</em>, 181–185, 2016.10.
+        </li>
+        <li>
+          <strong>Min-Ah Cheon</strong>, Hyeong-Won Seo, Jae-Hoon Kim, Eun-Hee Noh, Kyung-Hee Sung, EunYoung Lim. "An
+          Automated Scoring Tool for Korean Supply-Type Items Based on Semi-Supervised Learning". <em
+            >Proceedings of the 2nd Workshop on Natural Language Processing Techniques for Educational Applications
+            (ACL-IJCNLP 2015)</em
+          >, 59–63, 2015.07.
+        </li>
+        <li>
+          <strong>천민아</strong>, 김재훈, 서형원, 노은희, 성경희. "준지도 학습기반 자동채점시스템에서 채점자가 채점
+          결과에 미치는 영향". <em>한국컴퓨터종합학술대회 논문집</em>, 666–668, 2015.06.
+        </li>
+        <li>
+          <strong>천민아</strong>, 서형원, 김재훈, 노은희, 성경희, 임은영. "준지도학습 방법을 이용한 한국어 서답형 문항
+          자동채점 시스템". <em>제26회 한글 및 한국어 정보처리 학술대회</em>, 112–116, 2014.10.
+        </li>
+      </ol>
+
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white mb-2 mt-12">공저 논문</h3>
+      <h4 class="text-lg font-bold dark:text-white mt-6 mb-3">학술지 (7편)</h4>
+      <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400">
+        <li>
+          윤호, 김창현, <strong>천민아</strong>, 박호민, 남궁영, 최민석, 김재균, 김재훈. "자원부족 환경에 적합한 BIT
+          개체명 표기법". <em>정보과학회논문지</em>, 48(3), 293–301, 2021.03.
+        </li>
+        <li>
+          최민석, 김창현, 박호민, <strong>천민아</strong>, 윤호, 남궁영, 김재균, 김재훈. "XGBoost와 교차검증을 이용한
+          품사부착말뭉치에서의 오류 탐지". <em>정보처리학회논문지: 소프트웨어 및 데이터 공학</em>, 9(7), 221–228,
           2020.07.
         </li>
         <li>
-          김창현, 김재훈, 김재균, 최민석, 윤호, 박호민, <strong>천민아(공동)</strong>, 남궁영. "한국어 말덩이 정의와
-          구묶음: Bi-LSTM/CRFs 모델 활용". <em>정보과학회논문지</em>, 47(6), 587–595, 2020.06.
+          남궁영, 김창현, <strong>천민아</strong>, 박호민, 윤호, 최민석, 김재균, 김재훈. "한국어 말덩이 정의와 구묶음:
+          한국어 말덩이 부착 말뭉치와 Bi-LSTM/CRFs 모델을 활용하여". <em>정보과학회논문지</em>, 47(6), 587–595, 2020.06.
         </li>
         <li>
-          <strong>천민아(제1저자)</strong>, 김창현, 박호민, 김재훈. "Evaluating and Applying Deep Learning-Based
-          Multilingual Named Entity Recognition". <em>한국마린엔지니어링학회지</em>, 42(2), 106–113, 2018.02.
+          Hyeong-Won Seo, Hongseok Kwon, <strong>Min-Ah Cheon</strong>, Jae-Hoon Kim. "Bilingual Multiword Expression
+          Alignment by Constituent-Based Similarity Score". <em>Journal of Information Processing Systems</em>, 12(3),
+          455–467, 2016.09.
         </li>
         <li>
-          서형원, 김재훈, <strong>천민아(공동)</strong>, 권홍석. "Bilingual Multiword Expression Alignment by
-          Constituent-Based Similarity Score". <em>JIPS</em>, 12(3), 455–467, 2016.12.
+          Jae-Hoon Kim, Hyeong-Won Seo, Hong-Seok Kwon, <strong>Min-Ah Cheon</strong>. "Learning Bilingual Lexica from
+          Non-parallel Comparable Corpora using Perceptron Learning". <em
+            >International Journal of Applied Engineering Research</em
+          >, 10(18), 39501–39508, 2015.09.
         </li>
         <li>
-          <strong>천민아(제1저자)</strong>, 송미영, 성경희, 노은희, 김재훈, 김창현. "기계학습 분류기의 예측확률과
-          만장일치를 이용한 한국어 서답형 문항 자동채점 시스템". <em>정보처리학회논문지: 소프트웨어 및 데이터 공학</em>,
-          5(11), 527–534, 2016.11.
+          Hong-Seok Kwon, Hyeong-Won Seo, <strong>Minah Cheon</strong>, Jae-Hoon Kim. "Iterative bilingual lexicon
+          extraction from comparable corpora using a modified Perceptron algorithm". <em
+            >Contemporary Engineering Sciences</em
+          >, 7(24), 1335–1343, 2014.10.
         </li>
         <li>
-          <strong>천민아(제1저자)</strong>, 임은영, 성경희, 노은희, 김재훈, 서형원. "준지도학습 방법을 이용한 한국어
-          서답형 문항 반자동 채점". <em>인지과학</em>, 26(2), 147–165, 2015.06.
+          Hyeong-Won Seo, Hong-Seok Kwon, <strong>Minah Cheon</strong>, Jae-Hoon Kim. "Bilingual multi-word lexicon
+          construction via a pivot language". <em>Contemporary Engineering Sciences</em>, 7(23), 1225–1233, 2014.10.
         </li>
       </ol>
-
-      <h3 class="text-xl font-bold tracking-tight dark:text-white sm:text-2xl mb-4 mt-8">국내 학술대회</h3>
+      <h4 class="text-lg font-bold dark:text-white mt-6 mb-3">학술대회 (31편)</h4>
       <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400">
         <li>
-          <strong>천민아(제1저자)</strong>, 김창현, 박호민, 김재훈. "Multi-Head Attention 방법을 적용한 문자 기반의
-          다국어 개체명 인식". <em>제30회 한글 및 한국어 정보처리 학술대회</em>, 167–171, 2018.10.
+          박호민, <strong>천민아</strong>, 김재훈. "다중 작업 학습을 이용한 선박사고 형량 예측 모델". <em
+            >제32회 한글 및 한국어 정보처리 학술대회</em
+          >, 418–420, 2020.10.
         </li>
         <li>
-          <strong>천민아(제1저자)</strong>, 김창현, 박호민, 노경목, 김재훈. "제한된 언어 자원 환경에서의 다국어 개체명
-          인식". <em>제29회 한글 및 한국어 정보처리 학술대회</em>, 143–146, 2017.10.
+          김재균, 김창현, <strong>천민아</strong>, 박혁로, 김재훈. "형제어 대체를 이용한 개체명 말뭉치 생성". <em
+            >제32회 한글 및 한국어 정보처리 학술대회</em
+          >, 179–183, 2020.10.
         </li>
         <li>
-          <strong>천민아(제1저자)</strong>, 김창현, 김재훈, 노은희, 성경희, 송미영, 박종임, 김유향. "한국어 서답형 문항
-          자동채점 시스템의 성능 개선". <em>제28회 한글 및 한국어 정보처리 학술대회</em>, 181–185, 2016.10.
+          최민석, 김창현, <strong>천민아</strong>, 박혁로, 김재훈. "XGBoost와 교차검증을 이용한 구문분석 말뭉치에서의
+          오류탐지". <em>제32회 한글 및 한국어 정보처리 학술대회</em>, 103–107, 2020.10.
         </li>
         <li>
-          <strong>천민아(제1저자)</strong>, 성경희, 임은영, 노은희, 김재훈, 서형원. "준지도 학습기반 자동채점시스템에서
-          채점자가 채점 결과에 미치는 영향". <em>2015 한국컴퓨터종합학술대회 논문집</em>, 2015.06.
+          Ho-Min Park, <strong>Min-Ah Cheon</strong>, Young Namgoong, Ho Yoon, Min-Seok Choi, Jae-Kyun Kim, Jae-Hoon
+          Kim. "Evaluation of Bilingual Lexicon Production Efficiency by Similarity Measurement Method". <em
+            >Proceedings of the International Symposium on Marine Engineering and Technology</em
+          >, 2019.10.
         </li>
         <li>
-          서형원, 김재훈, <strong>천민아(교신)</strong>. "자기조직화 지도를 이용한 이중언어사전 자동 구축".
-          <em>한국정보처리학회 춘계학술대회</em>, 2015.04.
+          박호민, <strong>천민아</strong>, 남궁영, 최민석, 윤호, 김재균, 김재훈. "BPE를 활용한 한국어 감정사전 제작". <em
+            >제31회 한글 및 한국어 정보처리 학술대회</em
+          >, 510–513, 2019.10.
         </li>
         <li>
-          <strong>천민아(제1저자)</strong>, 서형원, 김재훈, 노은희, 성경희, 임은영. "준지도학습 방법을 이용한 한국어
-          서답형 문항 자동채점 시스템". <em>제26회 한글 및 한국어 정보처리 학술대회</em>, 2014.10.
+          김재균, 김창현, <strong>천민아</strong>, 박호민, 윤호, 남궁영, 최민석, 김재훈. "은닉 마르코프 모델을 이용한
+          한국어 개체명 말뭉치 생성". <em>제31회 한글 및 한국어 정보처리 학술대회</em>, 357–361, 2019.10.
+        </li>
+        <li>
+          최민석, 김창현, <strong>천민아</strong>, 박호민, 윤호, 남궁영, 김재균, 김재훈. "GMM을 이용한 품사 부착
+          말뭉치의 오류 탐지". <em>제31회 한글 및 한국어 정보처리 학술대회</em>, 246–251, 2019.10.
+        </li>
+        <li>
+          윤호, 김창현, <strong>천민아</strong>, 박호민, 남궁영, 최민석, 김재균, 김재훈. "BIT 표기법을 활용한 한국어
+          개체명 인식". <em>제31회 한글 및 한국어 정보처리 학술대회</em>, 133–138, 2019.10.
+        </li>
+        <li>
+          남궁영, 김창현, <strong>천민아</strong>, 박호민, 윤호, 최민석, 김재균, 김재훈. "구묶음을 반영한 한국어 의존
+          구조 말뭉치 생성". <em>제31회 한글 및 한국어 정보처리 학술대회</em>, 2019.10.
+        </li>
+        <li>
+          박호민, <strong>천민아</strong>, 남궁영, 윤호, 최민석, 김재균, 김재훈. "CNN 기반 감성 분류에서 단어표상 기법의
+          효율성 평가". <em>한국컴퓨터종합학술대회 논문집</em>, 625–627, 2019.06.
+        </li>
+        <li>
+          남궁영, 김창현, <strong>천민아</strong>, 박호민, 윤호, 최민석, 김재균, 김재훈. "Bi-LSTM/CRF 모델을 이용한
+          한국어 구묶음". <em>한국컴퓨터종합학술대회 논문집</em>, 631–633, 2019.06.
+        </li>
+        <li>
+          남궁영, 김창현, <strong>천민아</strong>, 박호민, 윤호, 최민석, 김재훈. "구문 분석을 위한 한국어 말덩이 정의". <em
+            >제30회 한글 및 한국어 정보처리 학술대회</em
+          >, 409–412, 2018.10.
+        </li>
+        <li>
+          최민석, 김창현, <strong>천민아</strong>, 박호민, 남궁영, 윤호, 김재훈. "임베디드 시스템에 적합한 한국어
+          복합명사 분해". <em>제30회 한글 및 한국어 정보처리 학술대회</em>, 316–320, 2018.10.
+        </li>
+        <li>
+          윤호, 김창현, <strong>천민아</strong>, 박호민, 남궁영, 최민석, 김재훈. "CRFs와 Bi-LSTM/CRFs의 비교 분석: 자동
+          띄어쓰기 관점에서". <em>제30회 한글 및 한국어 정보처리 학술대회</em>, 189–192, 2018.10.
+        </li>
+        <li>
+          박호민, <strong>천민아</strong>, 남궁영, 최민석, 윤호, 김재훈. "레이블 전파를 통한 감정사전 제작". <em
+            >제30회 한글 및 한국어 정보처리 학술대회</em
+          >, 91–94, 2018.10.
+        </li>
+        <li>
+          박호민, <strong>천민아</strong>, 남궁영, 윤호, 최민석, 장세은, 류길수, 김재훈. "셰익스피어의 '로미오와
+          줄리엣'을 활용한 감성분석". <em>한국마린엔지니어링학회 전기학술대회</em>, 267–268, 2018.04.
+        </li>
+        <li>
+          남궁영, <strong>천민아</strong>, 박호민, 윤호, 최민석, 김재훈. "NLTK를 활용한 보조용언구 및 조사상당어구
+          인식". <em>한국마린엔지니어링학회 전기학술대회</em>, 265–266, 2018.04.
+        </li>
+        <li>
+          윤호, <strong>천민아</strong>, 박호민, 남궁영, 최민석, 김재훈. "형태소 분석을 위한 사전 자동 생성". <em
+            >한국마린엔지니어링학회 전기학술대회</em
+          >, 263–264, 2018.04.
+        </li>
+        <li>
+          노경목, 김창현, <strong>천민아</strong>, 박호민, 윤호, 김재균, 김재훈. "개체명 사전 기반의 반자동 말뭉치 구축
+          도구". <em>제29회 한글 및 한국어 정보처리 학술대회</em>, 309–313, 2017.10.
+        </li>
+        <li>
+          박호민, 김창현, <strong>천민아</strong>, 노경목, 김재훈. "심층학습을 이용한 음절태깅 기반의 외래어 인식
+          시스템". <em>제29회 한글 및 한국어 정보처리 학술대회</em>, 71–75, 2017.10.
+        </li>
+        <li>
+          노경목, 김창현, <strong>천민아</strong>, 김재훈. "나이브 베이즈 분류기와 혼동행렬을 이용한 철자교정". <em
+            >제28회 한글 및 한국어 정보처리 학술대회</em
+          >, 310–312, 2016.10.
+        </li>
+        <li>
+          박호민, 김창현, 노경목, <strong>천민아</strong>, 김재훈. "동적 프로그래밍을 이용한 OCR에서 띄어쓰기 교정". <em
+            >제28회 한글 및 한국어 정보처리 학술대회</em
+          >, 243–245, 2016.10.
+        </li>
+        <li>
+          김정태, 김창현, <strong>천민아</strong>, 김재훈, 김재환. "중간언어 기반의 Word2vec와 CCA를 이용한 중간언어
+          사전 추출". <em>제28회 한글 및 한국어 정보처리 학술대회</em>, 2016.10.
+        </li>
+        <li>
+          이정태, <strong>천민아</strong>, 김재훈. "세종말뭉치로부터 용언 연어 추출". <em
+            >제27회 한글 및 한국어 정보처리 학술대회</em
+          >, 121–123, 2015.10.
+        </li>
+        <li>
+          Hyeong-Won Seo, <strong>Min-Ah Cheon</strong>, Jae-Hoon Kim. "Extracting Bilingual Lexica from Comparable
+          Corpora Using Self-Organizing Maps". <em
+            >Proceedings of the Eighth Workshop on Building and Using Comparable Corpora (ACL-IJCNLP 2015)</em
+          >, 62–67, 2015.07.
+        </li>
+        <li>
+          서형원, <strong>천민아(교신)</strong>, 김재훈. "자기조직화 지도를 이용한 이중언어사전 자동 구축". <em
+            >한국정보처리학회 춘계학술대회</em
+          >, 802–805, 2015.04.
+        </li>
+        <li>
+          Hong-Seok Kwon, Jae-Hoon Kim, <strong>Min-Ah Cheon(교신)</strong>, Hyeong-Won Seo. "Unsupervised Perceptron
+          Learning for Bilingual Lexicon Extraction with Synonym Vectors". <em
+            >2015 World Congress on IT Applications and Services</em
+          >, 2015.02.
+        </li>
+        <li>
+          Hong-Seok Kwon, Hyeong-Won Seo, <strong>Minah Cheon</strong>, Jae-Hoon Kim. "A neural network algorithm for
+          extracting bilingual lexica". <em>Advanced Science and Technology Letters, vol. 54 (Multimedia 2014)</em>,
+          37–40, 2014.
+        </li>
+        <li>
+          Hyeong-Won Seo, Hong-Seok Kwon, <strong>Minah Cheon</strong>, Jae-Hoon Kim. "Constructing bilingual multiword
+          lexicon for a resource-poor language pair". <em
+            >Advanced Science and Technology Letters, vol. 54 (Multimedia 2014)</em
+          >, 95–99, 2014.
+        </li>
+        <li>
+          이정태, <strong>천민아</strong>, 임상우, 전병석, 김재훈, 한영우. "빅데이터 기반의 오피니언 마이닝을 이용한
+          기업 가치 평가 시스템 개발". <em>제25회 한글 및 한국어 정보처리 학술대회</em>, 126–128, 2013.10.
+        </li>
+        <li>
+          서형원, 노경목, <strong>천민아</strong>, 김재훈. "준지도학습을 이용한 트윗 감정 분류". <em
+            >제24회 한글 및 한국어 정보처리 학술대회</em
+          >, 123–125, 2012.10.
         </li>
       </ol>
-    </Fragment>
-
-    <Fragment slot="bg">
-      <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
-    </Fragment>
-  </Content>
-
-  <!-- 국제 학술 논문 -->
-  <Content
-    id="publications-international"
-    isReversed
-    title="국제 학술 논문"
-    subtitle="국제 학술지(SCOPUS) 1편 · 국제 학술대회 3편"
-    image={{
-      src: 'https://images.unsplash.com/photo-1521295121783-8a321d551ad2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80',
-      alt: '세계 지도 — 국제 연구',
-    }}
-  >
-    <Fragment slot="content">
-      <h3 class="text-xl font-bold tracking-tight dark:text-white sm:text-2xl mb-4 mt-2">국제 학술지 (SCOPUS)</h3>
-      <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400">
-        <li>
-          Kim J.-H., <strong>Cheon M.-A.</strong>, Kwon H.-S., Seo H.-W. "Learning Bilingual Lexica from Non-parallel
-          Comparable Corpora using Perceptron Learning". <em>International Journal of Applied Engineering Research</em>,
-          10(18), 39501–39508, 2015.09.
-        </li>
-      </ol>
-
-      <h3 class="text-xl font-bold tracking-tight dark:text-white sm:text-2xl mb-4 mt-8">국제 학술대회</h3>
-      <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400">
-        <li>
-          <strong>Cheon M.-A. (제1저자)</strong>, Lim E., Sung K., Noh E., Kim J., Seo H. "An Automated Scoring Tool for
-          Korean Supply-Type Items Based on Semi-Supervised Learning". <em
-            >2nd Workshop on NLP Techniques for Educational Applications, ACL-IJCNLP</em
-          >, 2015.07.
-        </li>
-        <li>
-          Seo H., Kim J., <strong>Cheon M.-A.</strong> "Extracting Bilingual Lexica from Comparable Corpora Using Self-Organizing
-          Maps". <em>8th Workshop on Building and Using Comparable Corpora, ACL-IJCNLP</em>, 2015.07.
-        </li>
-        <li>
-          Kwon H., Kim J., <strong>Cheon M.-A. (교신)</strong>, Seo H. "Unsupervised Perceptron Learning for Bilingual
-          Lexicon Extraction with Synonym Vectors". <em>2015 World Congress on IT Applications and Services</em>,
-          2015.02.
-        </li>
-      </ol>
-    </Fragment>
-  </Content>
+    </div>
+  </section>
 
   <!-- 특허 -->
   <Content

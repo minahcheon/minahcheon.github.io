@@ -178,135 +178,335 @@ const metadata = {
     ]}
   />
 
-  <!-- Domestic Publications ******************* -->
-  <Content
-    id="publications-domestic"
-    title="Domestic Publications"
-    subtitle="7 Korean journal papers (KCI) · 6 Korean conference papers"
-    image={{
-      src: 'https://images.unsplash.com/photo-1455390582262-044cdead277a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80',
-      alt: 'Open notebook and pen — academic writing',
-    }}
-  >
-    <Fragment slot="content">
-      <h3 class="text-xl font-bold tracking-tight dark:text-white sm:text-2xl mb-4 mt-2">Korean Journals (KCI)</h3>
+  <!-- Publications ******************* -->
+  <section class="relative not-prose scroll-mt-[72px]" id="publications">
+    <div class="absolute inset-0 pointer-events-none -z-[1]" aria-hidden="true">
+      <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
+    </div>
+    <div class="relative mx-auto max-w-4xl px-4 md:px-6 py-12 md:py-16 lg:py-20 text-default">
+      <div class="mb-8 md:mx-auto md:mb-12 text-center max-w-3xl">
+        <h2 class="font-bold leading-tighter tracking-tighter font-heading text-heading text-3xl md:text-4xl">
+          Publications
+        </h2>
+        <p class="mt-4 text-muted text-xl">51 papers · 13 as first author · 38 co-authored</p>
+      </div>
+
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white mb-2">First-Author Papers</h3>
+      <h4 class="text-lg font-bold dark:text-white mt-6 mb-3">Journals (4)</h4>
       <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400">
         <li>
-          윤호, 김재훈, 김재균, 최민석, 남궁영, 박호민, <strong>천민아(공동)</strong>, 김창현. "자원부족 환경에 적합한
-          BIT 개체명 표기법". <em>정보과학회논문지</em>, 48(3), 293–301, 2021.03.
-        </li>
-        <li>
-          최민석, 김재훈, 김재균, 남궁영, 윤호, <strong>천민아(공동)</strong>, 박호민, 김창현. "XGBoost와 교차검증을
-          이용한 품사부착말뭉치에서의 오류 탐지". <em>정보처리학회논문지: 소프트웨어 및 데이터 공학</em>, 9(7), 221–228,
-          2020.07.
-        </li>
-        <li>
-          김창현, 김재훈, 김재균, 최민석, 윤호, 박호민, <strong>천민아(공동)</strong>, 남궁영. "한국어 말덩이 정의와
-          구묶음: Bi-LSTM/CRFs 모델 활용". <em>정보과학회논문지</em>, 47(6), 587–595, 2020.06.
-        </li>
-        <li>
-          <strong>Min-Ah Cheon (1st author)</strong>, Chang-Hyun Kim, Ho-Min Park, Jae-Hoon Kim. "Evaluating and
-          Applying Deep Learning-Based Multilingual Named Entity Recognition". <em
+          <strong>Min-Ah Cheon</strong>, Chang-Hyun Kim, Ho-Min Park, Jae-Hoon Kim. "Evaluating and Applying Deep
+          Learning-Based Multilingual Named Entity Recognition". <em
             >Journal of the Korean Society of Marine Engineering</em
           >, 42(2), 106–113, Feb 2018.
         </li>
         <li>
-          서형원, 김재훈, <strong>천민아(공동)</strong>, 권홍석. "Bilingual Multiword Expression Alignment by
-          Constituent-Based Similarity Score". <em>JIPS</em>, 12(3), 455–467, 2016.12.
+          <strong>Min-Ah Cheon</strong>, Chang-Hyun Kim, Jae-Hoon Kim, Eun-Hee Noh, Kyung-Hee Sung, Mi-Young Song.
+          "Automated Scoring System for Korean Short-Answer Questions Using Predictability and Unanimity". <em
+            >KIPS Transactions on Software and Data Engineering</em
+          >, 5(11), 527–534, Nov 2016.
         </li>
         <li>
-          <strong>천민아(제1저자)</strong>, 송미영, 성경희, 노은희, 김재훈, 김창현. "기계학습 분류기의 예측확률과
-          만장일치를 이용한 한국어 서답형 문항 자동채점 시스템". <em>정보처리학회논문지: 소프트웨어 및 데이터 공학</em>,
-          5(11), 527–534, 2016.11.
+          <strong>Min-Ah Cheon</strong>, Hyeong-Won Seo, Jae-Hoon Kim, Eun-Hee Noh, Kyung-Hee Sung, Eun-Young Lim.
+          "Semi-automatic scoring for short Korean free-text response using semi-supervised learning". <em
+            >Korean Journal of Cognitive Science</em
+          >, 26(2), 147–165, Jun 2015.
         </li>
         <li>
-          <strong>천민아(제1저자)</strong>, 임은영, 성경희, 노은희, 김재훈, 서형원. "준지도학습 방법을 이용한 한국어
-          서답형 문항 반자동 채점". <em>인지과학</em>, 26(2), 147–165, 2015.06.
+          <strong>천민아</strong>, 하현주, 김양호, 황훈규, 김재훈. "가로 세로 낱말 맞추기 게임 어플리케이션을 위한
+          보드판 자동 생성 방법". <em>Journal of the Research Institute of Industrial Technology</em>, 30(1), 78–83,
+          2013 (in Korean).
         </li>
       </ol>
-
-      <h3 class="text-xl font-bold tracking-tight dark:text-white sm:text-2xl mb-4 mt-8">Korean Conferences</h3>
+      <h4 class="text-lg font-bold dark:text-white mt-6 mb-3">Conferences and Workshops (9)</h4>
       <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400">
         <li>
-          <strong>Min-Ah Cheon (1st author)</strong>, Chang-Hyun Kim, Ho-Min Park, Jae-Hoon Kim. "Character-Aware Neural
-          Networks with Multi-Head Attention Mechanism for Multilingual Named Entity Recognition". <em
-            >The 30th Annual Conference on Human & Cognitive Language Technology (HCLT)</em
+          <strong>Min-Ah Cheon</strong>, Chang-Hyun Kim, Jae-Kyun Kim, Ho-Min Park, Ho Yoon, Min-Seok Choi, Young
+          Namgoong, Jae-Hoon Kim. "Performance Evaluation of Character-Aware Multilingual Named Entity Recognition with
+          Multi-Head Attention". <em>Proceedings of the International Symposium on Marine Engineering and Technology</em
+          >, Oct 2019.
+        </li>
+        <li>
+          <strong>Min-Ah Cheon</strong>, Chang-Hyun Kim, Ho-Min Park, Jae-Hoon Kim. "Character-Aware Neural Networks
+          with Multi-Head Attention Mechanism for Multilingual Named Entity Recognition". <em
+            >The 30th Annual Conference on Human and Cognitive Language Technology (HCLT)</em
           >, 167–171, Oct 2018.
         </li>
         <li>
-          <strong>Min-Ah Cheon (1st author)</strong>, Chang-Hyun Kim, Ho-Min Park, Kyung-Mok Noh, Jae-Hoon Kim.
-          "Multilingual Named Entity Recognition with Limited Language Resources". <em
-            >The 29th Annual Conference on Human & Cognitive Language Technology (HCLT)</em
+          <strong>Min-Ah Cheon</strong>, Chang-Hyun Kim, Ho-Min Park, Kyung-Mok Noh, Jae-Hoon Kim. "Character-Aware
+          Named Entity Recognition Using Bi_LSTM/CRF". <em
+            >Proceedings of the International Symposium on Marine Engineering and Technology</em
+          >, 126–128, Oct 2017.
+        </li>
+        <li>
+          <strong>Min-Ah Cheon</strong>, Chang-Hyun Kim, Ho-Min Park, Kyung-Mok Noh, Jae-Hoon Kim. "Multilingual Named
+          Entity Recognition with Limited Language Resources". <em
+            >The 29th Annual Conference on Human and Cognitive Language Technology (HCLT)</em
           >, 143–146, Oct 2017.
         </li>
         <li>
-          <strong>천민아(제1저자)</strong>, 김창현, 김재훈, 노은희, 성경희, 송미영, 박종임, 김유향. "한국어 서답형 문항
-          자동채점 시스템의 성능 개선". <em>제28회 한글 및 한국어 정보처리 학술대회</em>, 181–185, 2016.10.
+          <strong>Min-Ah Cheon</strong>, Jae-Hoon Kim, Eunhee Noh, Mi-Young Song, Jong-Im Park, Yuhyang Kim, Do-Gil Lee.
+          "Classify and Examine: Using Semi-supervised Learning with Ensemble Learning to Score Short-Answer Questions
+          in Korean". <em
+            >Proceedings of the First Workshop on Women and Underrepresented Minorities in Natural Language Processing
+            (WiNLP)</em
+          >, Jul 2017.
         </li>
         <li>
-          <strong>천민아(제1저자)</strong>, 성경희, 임은영, 노은희, 김재훈, 서형원. "준지도 학습기반 자동채점시스템에서
-          채점자가 채점 결과에 미치는 영향". <em>2015 한국컴퓨터종합학술대회 논문집</em>, 2015.06.
+          <strong>Min-Ah Cheon</strong>, Chang-Hyun Kim, Jae-Hoon Kim, Eun-Hee Noh, Kyung-Hee Sung, Mi-Young Song,
+          Jong-Im Park, Yuhyang Kim. "Performance Comparison of Automated Scoring System for Korean Short-Answer
+          Questions". <em>The 28th Annual Conference on Human and Cognitive Language Technology (HCLT)</em>, 181–185,
+          Oct 2016.
         </li>
         <li>
-          서형원, 김재훈, <strong>천민아(교신)</strong>. "자기조직화 지도를 이용한 이중언어사전 자동 구축".
-          <em>한국정보처리학회 춘계학술대회</em>, 2015.04.
+          <strong>Min-Ah Cheon</strong>, Hyeong-Won Seo, Jae-Hoon Kim, Eun-Hee Noh, Kyung-Hee Sung, EunYoung Lim. "An
+          Automated Scoring Tool for Korean Supply-Type Items Based on Semi-Supervised Learning". <em
+            >Proceedings of the 2nd Workshop on Natural Language Processing Techniques for Educational Applications
+            (ACL-IJCNLP 2015)</em
+          >, 59–63, Jul 2015.
         </li>
         <li>
-          <strong>천민아(제1저자)</strong>, 서형원, 김재훈, 노은희, 성경희, 임은영. "준지도학습 방법을 이용한 한국어
-          서답형 문항 자동채점 시스템". <em>제26회 한글 및 한국어 정보처리 학술대회</em>, 2014.10.
+          <strong>Min-Ah Cheon</strong>, Jae-Hoon Kim, Hyeong-Won Seo, Eun-Hee Noh, Kyung-Hee Sung. "Effects of human
+          raters on results of an automatic scoring system based on semi-supervised learning". <em
+            >Proceedings of the Korea Computer Congress</em
+          >, 666–668, Jun 2015.
         </li>
-      </ol>
-    </Fragment>
-
-    <Fragment slot="bg">
-      <div class="absolute inset-0 bg-blue-50 dark:bg-transparent"></div>
-    </Fragment>
-  </Content>
-
-  <!-- International Publications ******************* -->
-  <Content
-    id="publications-international"
-    isReversed
-    title="International Publications"
-    subtitle="International Journal (SCOPUS) 1 · International Conferences 3"
-    image={{
-      src: 'https://images.unsplash.com/photo-1521295121783-8a321d551ad2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80',
-      alt: 'World map — international research',
-    }}
-  >
-    <Fragment slot="content">
-      <h3 class="text-xl font-bold tracking-tight dark:text-white sm:text-2xl mb-4 mt-2">
-        International Journal (SCOPUS)
-      </h3>
-      <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400">
         <li>
-          Kim J.-H., <strong>Cheon M.-A.</strong>, Kwon H.-S., Seo H.-W. "Learning Bilingual Lexica from Non-parallel
-          Comparable Corpora using Perceptron Learning". <em>International Journal of Applied Engineering Research</em>,
-          10(18), 39501–39508, Sep 2015.
+          <strong>Min-Ah Cheon</strong>, Hyeong-Won Seo, Jae-Hoon Kim, Eun-Hee Noh, Kyung-Hee Sung, EunYoung Lim.
+          "Korean Automated Scoring System for Supply-Type Items using Semi-Supervised Learning". <em
+            >The 26th Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 112–116, Oct 2014.
         </li>
       </ol>
 
-      <h3 class="text-xl font-bold tracking-tight dark:text-white sm:text-2xl mb-4 mt-8">International Conferences</h3>
+      <h3 class="text-2xl font-bold tracking-tight dark:text-white mb-2 mt-12">Co-Authored Papers</h3>
+      <h4 class="text-lg font-bold dark:text-white mt-6 mb-3">Journals (7)</h4>
       <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400">
         <li>
-          <strong>Cheon M.-A. (1st author)</strong>, Lim E., Sung K., Noh E., Kim J., Seo H. "An Automated Scoring Tool
-          for Korean Supply-Type Items Based on Semi-Supervised Learning". <em
-            >2nd Workshop on NLP Techniques for Educational Applications, ACL-IJCNLP</em
-          >, Jul 2015.
+          Ho Yoon, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Ho-Min Park, Young Namgoong, Min-Seok Choi, Jae-Kyun
+          Kim, Jae-Hoon Kim. "A BIT Named Entity Format Suitable for Low Resource Environments". <em
+            >Journal of KIISE</em
+          >, 48(3), 293–301, Mar 2021.
         </li>
         <li>
-          Seo H., Kim J., <strong>Cheon M.-A.</strong> "Extracting Bilingual Lexica from Comparable Corpora Using Self-Organizing
-          Maps". <em>8th Workshop on Building and Using Comparable Corpora, ACL-IJCNLP</em>, Jul 2015.
+          Min-Seok Choi, Chang-Hyun Kim, Ho-Min Park, <strong>Min-Ah Cheon</strong>, Ho Yoon, Young Namgoong, Jae-Kyun
+          Kim, Jae-Hoon Kim. "Detecting Errors in POS-Tagged Corpus on XGBoost and Cross Validation". <em
+            >KIPS Transactions on Software and Data Engineering</em
+          >, 9(7), 221–228, Jul 2020.
         </li>
         <li>
-          Kwon H., Kim J., <strong>Cheon M.-A. (corresponding)</strong>, Seo H. "Unsupervised Perceptron Learning for
-          Bilingual Lexicon Extraction with Synonym Vectors". <em
+          Young Namgoong, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Ho-Min Park, Ho Yoon, Min-Seok Choi, Jae-Kyun
+          Kim, Jae-Hoon Kim. "Defining Chunks and Chunking using Its Corpus and Bi-LSTM/CRFs in Korean". <em
+            >Journal of KIISE</em
+          >, 47(6), 587–595, Jun 2020.
+        </li>
+        <li>
+          Hyeong-Won Seo, Hongseok Kwon, <strong>Min-Ah Cheon</strong>, Jae-Hoon Kim. "Bilingual Multiword Expression
+          Alignment by Constituent-Based Similarity Score". <em>Journal of Information Processing Systems</em>, 12(3),
+          455–467, Sep 2016.
+        </li>
+        <li>
+          Jae-Hoon Kim, Hyeong-Won Seo, Hong-Seok Kwon, <strong>Min-Ah Cheon</strong>. "Learning Bilingual Lexica from
+          Non-parallel Comparable Corpora using Perceptron Learning". <em
+            >International Journal of Applied Engineering Research</em
+          >, 10(18), 39501–39508, Sep 2015.
+        </li>
+        <li>
+          Hong-Seok Kwon, Hyeong-Won Seo, <strong>Minah Cheon</strong>, Jae-Hoon Kim. "Iterative bilingual lexicon
+          extraction from comparable corpora using a modified Perceptron algorithm". <em
+            >Contemporary Engineering Sciences</em
+          >, 7(24), 1335–1343, Oct 2014.
+        </li>
+        <li>
+          Hyeong-Won Seo, Hong-Seok Kwon, <strong>Minah Cheon</strong>, Jae-Hoon Kim. "Bilingual multi-word lexicon
+          construction via a pivot language". <em>Contemporary Engineering Sciences</em>, 7(23), 1225–1233, Oct 2014.
+        </li>
+      </ol>
+      <h4 class="text-lg font-bold dark:text-white mt-6 mb-3">Conferences and Workshops (31)</h4>
+      <ol class="list-decimal pl-6 space-y-3 text-muted dark:text-slate-400">
+        <li>
+          Ho-Min Park, <strong>Min-Ah Cheon</strong>, Jae-Hoon Kim. "Developing a Model for Predicting of Ships
+          Accidents Using Multi-Task Learning". <em
+            >The 32nd Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 418–420, Oct 2020.
+        </li>
+        <li>
+          Jae-Kyun Kim, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Hyuk-Ro Park, Jae-Hoon Kim. "Named Entity Tagged
+          Corpus Augmentation Using Co-Hyponym Replacement". <em
+            >The 32nd Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 179–183, Oct 2020.
+        </li>
+        <li>
+          Min-Seok Choi, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Hyuk-Ro Park, Jae-Hoon Kim. "Detecting Errors in
+          Dependency Treebank through XGBoost and Cross Validation". <em
+            >The 32nd Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 103–107, Oct 2020.
+        </li>
+        <li>
+          Ho-Min Park, <strong>Min-Ah Cheon</strong>, Young Namgoong, Ho Yoon, Min-Seok Choi, Jae-Kyun Kim, Jae-Hoon
+          Kim. "Evaluation of Bilingual Lexicon Production Efficiency by Similarity Measurement Method". <em
+            >Proceedings of the International Symposium on Marine Engineering and Technology</em
+          >, Oct 2019.
+        </li>
+        <li>
+          Ho-Min Park, <strong>Min-Ah Cheon</strong>, Young Namgoong, Min-Seok Choi, Ho Yoon, Jae-Kyun Kim, Jae-Hoon
+          Kim. "Developing a Korean Sentiment Lexicon through BPE". <em
+            >The 31st Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 510–513, Oct 2019.
+        </li>
+        <li>
+          Jae-Kyun Kim, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Ho-Min Park, Ho Yoon, Young Namgoong, Min-Seok
+          Choi, Jae-Hoon Kim. "Generating Korean NER Corpus using Hidden Markov Model". <em
+            >The 31st Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 357–361, Oct 2019.
+        </li>
+        <li>
+          Min-Seok Choi, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Ho-Min Park, Ho Yoon, Young Namgoong, Jae-Kyun
+          Kim, Jae-Hoon Kim. "Detecting errors on Korean POS tagged corpus using GMM". <em
+            >The 31st Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 246–251, Oct 2019.
+        </li>
+        <li>
+          Ho Yoon, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Ho-Min Park, Young Namgoong, Min-Seok Choi, Jae-Kyun
+          Kim, Jae-Hoon Kim. "Korean Named Entity Recognition Using BIT Representation". <em
+            >The 31st Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 133–138, Oct 2019.
+        </li>
+        <li>
+          Young Namgoong, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Ho-Min Park, Ho Yoon, Min-Seok Choi, Jae-Kyun
+          Kim, Jae-Hoon Kim. "Building Korean Dependency Treebanks Reflected Chunking". <em
+            >The 31st Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, Oct 2019.
+        </li>
+        <li>
+          Ho-Min Park, <strong>Min-Ah Cheon</strong>, Young Namgoong, Ho Yoon, Min-Seok Choi, Jae-Kyun Kim, Jae-Hoon
+          Kim. "Evaluating the effectiveness of word embedding on CNN based sentiment classification". <em
+            >Proceedings of the Korea Computer Congress</em
+          >, 625–627, Jun 2019.
+        </li>
+        <li>
+          Young Namgoong, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Ho-Min Park, Ho Yoon, Min-Seok Choi, Jae-Kyun
+          Kim, Jae-Hoon Kim. "Korean Chunking using Bi-LSTM/CRF". <em>Proceedings of the Korea Computer Congress</em>,
+          631–633, Jun 2019.
+        </li>
+        <li>
+          Young Namgoong, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Ho-Min Park, Ho Yoon, Min-Seok Choi, Jae-Hoon
+          Kim. "Defining Chunks for Parsing in Korean". <em
+            >The 30th Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 409–412, Oct 2018.
+        </li>
+        <li>
+          Min-Seok Choi, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Ho-Min Park, Young Namgoong, Ho Yoon, Jae-Hoon
+          Kim. "Korean Compound Nouns Decomposition Suitable for Embedded Systems". <em
+            >The 30th Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 316–320, Oct 2018.
+        </li>
+        <li>
+          Ho Yoon, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Ho-Min Park, Young Namgoong, Min-Seok Choi, Jae-Hoon
+          Kim. "CRFs versus Bi-LSTM/CRFs: Automatic Word Spacing Perspective". <em
+            >The 30th Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 189–192, Oct 2018.
+        </li>
+        <li>
+          Ho-Min Park, <strong>Min-Ah Cheon</strong>, Young Namgoong, Min-Seok Choi, Ho Yoon, Jae-Hoon Kim. "Developing
+          a Korean sentiment lexicon through label propagation". <em
+            >The 30th Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 91–94, Oct 2018.
+        </li>
+        <li>
+          Ho-Min Park, <strong>Min-Ah Cheon</strong>, Young Namgoong, Ho Yoon, Min-Seok Choi, Se-Eun Jhang, Keel-Soo
+          Rhyu, Jae-Hoon Kim. "Sentiment analysis on Shakespeare's 'Romeo and Juliet'". <em
+            >Proceedings of the 42nd KOSME Spring Conference</em
+          >, 267–268, Apr 2018.
+        </li>
+        <li>
+          Young Namgoong, <strong>Min-Ah Cheon</strong>, Ho-Min Park, Ho Yoon, Min-Seok Choi, Jae-Hoon Kim. "Chunking
+          auxiliary verb and particle equivalent phrases through NLTK". <em
+            >Proceedings of the 42nd KOSME Spring Conference</em
+          >, 265–266, Apr 2018.
+        </li>
+        <li>
+          Ho Yoon, <strong>Min-Ah Cheon</strong>, Ho-Min Park, Young Namgoong, Min-Seok Choi, Jae-Hoon Kim.
+          "Automatically generating dictionary for Korean morphological analysis". <em
+            >Proceedings of the 42nd KOSME Spring Conference</em
+          >, 263–264, Apr 2018.
+        </li>
+        <li>
+          Kyung-Mok Noh, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Ho-Min Park, Ho Yoon, Jae-Kyun Kim, Jae-Hoon
+          Kim. "A semi-automatic annotation tool based on named entity dictionary". <em
+            >The 29th Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 309–313, Oct 2017.
+        </li>
+        <li>
+          Ho-Min Park, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Kyung-Mok Noh, Jae-Hoon Kim. "Loanword recognition
+          using deep learning". <em>The 29th Annual Conference on Human and Cognitive Language Technology (HCLT)</em>,
+          71–75, Oct 2017.
+        </li>
+        <li>
+          Kyung-Mok Noh, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Jae-Hoon Kim. "Using Naïve Bayes Classifier and
+          Confusion Matrix Spelling Correction in OCR". <em
+            >The 28th Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 310–312, Oct 2016.
+        </li>
+        <li>
+          Ho-Min Park, Chang-Hyun Kim, Kyung-Mok Noh, <strong>Min-Ah Cheon</strong>, Jae-Hoon Kim. "Using Dynamic
+          Programming for Word Segmentation in OCR". <em
+            >The 28th Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 243–245, Oct 2016.
+        </li>
+        <li>
+          Jeong-Tae Kim, Chang-Hyun Kim, <strong>Min-Ah Cheon</strong>, Jae-Hoon Kim, Jae-Hwan Kim. "Pivot-based
+          Bilingual Lexicon Extraction Using Word2Vec and CCA". <em
+            >The 28th Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, Oct 2016.
+        </li>
+        <li>
+          Jeong-Tae Lee, <strong>Min-Ah Cheon</strong>, Jae-Hoon Kim. "Verbal collocation extraction from Sejong tagged
+          corpus". <em>The 27th Annual Conference on Human and Cognitive Language Technology (HCLT)</em>, 121–123, Oct
+          2015.
+        </li>
+        <li>
+          Hyeong-Won Seo, <strong>Min-Ah Cheon</strong>, Jae-Hoon Kim. "Extracting Bilingual Lexica from Comparable
+          Corpora Using Self-Organizing Maps". <em
+            >Proceedings of the Eighth Workshop on Building and Using Comparable Corpora (ACL-IJCNLP 2015)</em
+          >, 62–67, Jul 2015.
+        </li>
+        <li>
+          Hyeong-Won Seo, <strong>Min-Ah Cheon (corresponding)</strong>, Jae-Hoon Kim. "Bilingual lexicon extraction
+          using self-organizing maps". <em>Proceedings of the 39th KIPS Spring Conference</em>, 802–805, Apr 2015.
+        </li>
+        <li>
+          Hong-Seok Kwon, Jae-Hoon Kim, <strong>Min-Ah Cheon (corresponding)</strong>, Hyeong-Won Seo. "Unsupervised
+          Perceptron Learning for Bilingual Lexicon Extraction with Synonym Vectors". <em
             >2015 World Congress on IT Applications and Services</em
           >, Feb 2015.
         </li>
+        <li>
+          Hong-Seok Kwon, Hyeong-Won Seo, <strong>Minah Cheon</strong>, Jae-Hoon Kim. "A neural network algorithm for
+          extracting bilingual lexica". <em>Advanced Science and Technology Letters, vol. 54 (Multimedia 2014)</em>,
+          37–40, 2014.
+        </li>
+        <li>
+          Hyeong-Won Seo, Hong-Seok Kwon, <strong>Minah Cheon</strong>, Jae-Hoon Kim. "Constructing bilingual multiword
+          lexicon for a resource-poor language pair". <em
+            >Advanced Science and Technology Letters, vol. 54 (Multimedia 2014)</em
+          >, 95–99, 2014.
+        </li>
+        <li>
+          J.-T. Lee, <strong>M.-A. Cheon</strong>, S.-W. Lim, B.-S. Jeon, J.-H. Kim, Y.-W. Han. "Developing corporate
+          valuation system with opinion mining based on big data". <em
+            >The 25th Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 126–128, Oct 2013.
+        </li>
+        <li>
+          Hyeong-Won Seo, Kyung-Mok Noh, <strong>Min-Ah Cheon</strong>, Jae-Hoon Kim. "Sentiment Classification for
+          Korean Tweets via Semi-Supervised Learning". <em
+            >The 24th Annual Conference on Human and Cognitive Language Technology (HCLT)</em
+          >, 123–125, Oct 2012.
+        </li>
       </ol>
-    </Fragment>
-  </Content>
+    </div>
+  </section>
 
   <!-- Patents ******************* -->
   <Content
