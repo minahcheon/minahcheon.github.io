@@ -2,6 +2,7 @@
 
 export const headerData = {
   links: [
+    { text: '홈', href: '/' },
     { text: '소개', href: '/about' },
     { text: '이력서', href: '/resume' },
   ],
@@ -10,6 +11,7 @@ export const headerData = {
 
 export const headerDataEn = {
   links: [
+    { text: 'Home', href: '/en' },
     { text: 'About', href: '/en/about' },
     { text: 'Resume', href: '/en/resume' },
   ],
