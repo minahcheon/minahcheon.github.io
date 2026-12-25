@@ -10,20 +10,31 @@ export interface Project {
   sections: { title: string; items: string[] }[];
   results: string[];
   links?: { text: string; href: string }[];
-  image?: 'patents' | 'ner';
+  image?: 'patents' | 'ner' | 'report';
 }
 
-// 보안유지서약 대상 과제: 카드만 두고 상세 페이지를 만들지 않는다. 내용을 더 적지 말 것.
-export const confidential = [
-  {
-    title: '해외 R&D 유망기술 관련 과제',
-    org: '한국연구재단 · 주식회사 메타인텔리전스',
-    icon: 'tabler:lock',
-    summary: 'AI Agent workflow 기반 분석 보고서 생성.',
-  },
-];
-
 export const projects: Project[] = [
+  // 보안유지서약 대상 과제: 개요와 일반적인 흐름만. 내용을 더 적지 말 것.
+  {
+    slug: 'agent-report-generation',
+    title: 'AI Agent workflow 기반 보고서 생성',
+    org: '한국연구재단 · 주식회사 메타인텔리전스',
+    period: '2024.07 — 2024.12 / 2025.06 — 2026.02',
+    icon: 'tabler:file-check',
+    summary: 'AI Agent workflow를 구성해 분석 보고서를 생성.',
+    facts: [],
+    sections: [
+      {
+        title: '개요',
+        items: [
+          '자료를 모으고, AI Agent가 분석하고, 결과를 확인해 보고서로 정리하는 흐름',
+          '상세 내용은 보안유지서약에 따라 비공개',
+        ],
+      },
+    ],
+    results: [],
+    image: 'report',
+  },
   {
     slug: 'tech-scout',
     title: 'tech-scout (개인 프로젝트, 진행 중)',
@@ -66,10 +77,7 @@ export const projects: Project[] = [
         ],
       },
     ],
-    results: [
-      '로컬 모델(qwen3 14B)로 10건 실행',
-      '결함 4건 수정, 테스트 11건 추가 (코드는 AI 리뷰 도구의 리뷰와 테스트를 거쳐 병합)',
-    ],
+    results: [],
   },
   {
     slug: 'automated-scoring',
@@ -148,7 +156,6 @@ export const projects: Project[] = [
       },
     ],
     results: ['개체명 인식 주제 제1저자 논문 5편 (학술지 1편, 학술대회 4편)', '공학박사 학위 (2021)'],
-    links: [{ text: '논문', href: '/resume#publications' }],
     image: 'ner',
   },
 ];
