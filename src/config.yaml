@@ -9,7 +9,7 @@ metadata:
   title:
     default: 천민아 (Cheon Min-Ah)
     template: '%s — 천민아 (Cheon Min-Ah)'
-  description: '자연언어처리(NLP) · 인공지능 · LLM 프롬프트 엔지니어링 연구원 (공학박사). Architecting language intelligence by bridging linguistic theory with applied machine learning.'
+  description: 'LLM Agent · RAG · LLM 평가 · 자연어처리 연구원 (공학박사). Architecting language intelligence by bridging linguistic theory with applied machine learning.'
   robots:
     index: true
     follow: true

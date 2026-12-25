@@ -31,8 +31,8 @@ export const footerData = {
     {
       title: 'Connect',
       links: [
-        { text: 'Email', href: 'mailto:minahcheon@metaintelligence.co.kr' },
-        { text: 'MetaIntelligence', href: 'https://metaintelligence.co.kr' },
+        { text: 'Email', href: 'mailto:minah.cheon@gmail.com' },
+        { text: 'GitHub', href: 'https://github.com/minahcheon' },
       ],
     },
   ],
@@ -41,7 +41,7 @@ export const footerData = {
     {
       ariaLabel: 'Email',
       icon: 'tabler:mail',
-      href: 'mailto:minahcheon@metaintelligence.co.kr',
+      href: 'mailto:minah.cheon@gmail.com',
     },
   ],
   footNote: `
@@ -62,8 +62,8 @@ export const footerDataKo = {
     {
       title: '연락처',
       links: [
-        { text: '이메일', href: 'mailto:minahcheon@metaintelligence.co.kr' },
-        { text: '메타인텔리전스', href: 'https://metaintelligence.co.kr' },
+        { text: '이메일', href: 'mailto:minah.cheon@gmail.com' },
+        { text: 'GitHub', href: 'https://github.com/minahcheon' },
       ],
     },
   ],
@@ -72,7 +72,7 @@ export const footerDataKo = {
     {
       ariaLabel: 'Email',
       icon: 'tabler:mail',
-      href: 'mailto:minahcheon@metaintelligence.co.kr',
+      href: 'mailto:minah.cheon@gmail.com',
     },
   ],
   footNote: `

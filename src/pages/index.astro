@@ -9,7 +9,7 @@ import BlogLatestPosts from '~/components/widgets/BlogLatestPosts.astro';
 import { getPermalink } from '~/utils/permalinks';
 
 const metadata = {
-  title: 'Min-Ah Cheon — NLP & LLM Prompt Engineering Researcher',
+  title: 'Min-Ah Cheon — LLM Agent · RAG · LLM Evaluation · NLP',
   ignoreTitleTemplate: true,
 };
 ---
@@ -28,7 +28,7 @@ const metadata = {
     </Fragment>
 
     <Fragment slot="subtitle">
-      <span class="font-semibold">NLP · Generative AI · LLM Prompt Engineering</span> Researcher (Ph.D. in Engineering).
+      <span class="font-semibold">LLM Agent · RAG · LLM Evaluation · NLP</span> Researcher (Ph.D. in Engineering).
       <br />
       Architecting language intelligence by bridging linguistic theory with applied machine learning.
     </Fragment>
@@ -39,12 +39,12 @@ const metadata = {
     id="competencies"
     tagline="Core Competencies"
     title="What I do"
-    subtitle="From LLM prompt engineering to corpus construction and automated scoring — research and engineering across the full NLP stack."
+    subtitle="From LLM agents and retrieval-augmented generation to corpus construction and automated scoring — research and engineering across the full NLP stack."
     items={[
       {
-        title: 'LLM Prompt Engineering',
+        title: 'LLM Agents & RAG',
         description:
-          'Researching workflow optimization with large language models. Designing and evaluating prompts for generative AI applications.',
+          'Built a LangChain multi-agent pipeline that collects evidence, evaluates technologies on seven indicators, and generates reports, with a separate ChromaDB collection per technology.',
         icon: 'tabler:prompt',
       },
       {
@@ -62,7 +62,7 @@ const metadata = {
       {
         title: 'Automated Scoring',
         description:
-          'Built a Korean short-answer automated scoring system with KICE over five years, resulting in three registered patents.',
+          'Researched Korean short-answer automated scoring with KICE across three annual projects (2014–2016). Co-inventor on three registered patents.',
         icon: 'tabler:checks',
       },
       {
@@ -91,9 +91,8 @@ const metadata = {
           'Ph.D. in Computer Engineering, Korea Maritime & Ocean University (2021). M.S. (2016), B.S. (2014). Advisor: Prof. Jae-Hoon Kim.',
       },
       {
-        title: 'Current Affiliation',
-        description:
-          'Inside Director, Computer Science & AI Center, MetaIntelligence Inc. (Jan 2024 — present).',
+        title: 'Recent Affiliation',
+        description: 'Researcher, Corporate R&D Center, MetaIntelligence Inc. (Jan 2024 — Dec 2026).',
       },
       {
         title: 'Research Output',
@@ -115,8 +114,8 @@ const metadata = {
       </p>
       <br />
       <p>
-        Today I lead workflow-efficiency research with LLM prompt engineering at MetaIntelligence, alongside global R&D
-        trend analysis.
+        At MetaIntelligence I developed an LLM-based system that evaluates emerging technologies and generates analysis
+        reports for the National Research Foundation of Korea.
       </p>
     </Fragment>
 
